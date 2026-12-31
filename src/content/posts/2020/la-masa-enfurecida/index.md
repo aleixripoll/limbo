@@ -2,10 +2,7 @@
 title: "La masa enfurecida"
 description: "Douglas Murray"
 authors: [ "Dr. Fenilalanino" ]
-image: ./pexels-shane-aldendorff-4561540.webp
-image_attribution:
-  author: Shane Aldendorff
-  url: https://www.pexels.com/ca-es/foto/gent-carrer-signe-multitud-4561540/
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: ["historia", "filosofia"]
 draft: false

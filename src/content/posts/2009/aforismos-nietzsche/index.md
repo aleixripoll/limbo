@@ -3,7 +3,7 @@ title: "Aforismos"
 description: "Friedrich Nietzsche"
 authors: [ "Dr. Fenilalanino" ]
 image: ./cover.png
-categories: [ "literatura" ]
+categories: [ "Cites" ]
 tags: [ "frases", "filosofia" ]
 draft: false
 date: 2009-04-10T17:23

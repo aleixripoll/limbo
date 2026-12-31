@@ -2,7 +2,7 @@
 title: "Things the grandchildren should know"
 description: "Autobiografia de Mark Oliver Everett, cantant dels Eels."
 authors: ["Dr. Fenilalanino"]
-image: ./cover.webp
+image: ./cover.jpg
 categories: ["literatura"]
 tags: []
 lang: en

@@ -6,7 +6,7 @@ image: ./pexels-janko-ferlic-590493.jpg
 image_attribution:
     author: Janko Ferlic
     url: https://www.pexels.com/ca-es/foto/llums-llibres-desenfocament-bombeta-590493/
-categories: ["literatura"]
+categories: ["Cites"]
 tags: ["frases"]
 draft: false
 date: 2009-03-17T22:28

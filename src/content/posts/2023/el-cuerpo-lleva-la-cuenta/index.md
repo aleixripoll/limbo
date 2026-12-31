@@ -2,11 +2,7 @@
 title: "El cuerpo lleva la cuenta"
 description: "Bessel van der Kolk"
 authors: [ "Dra. Valina" ]
-image: ./ball-5586847_1920.jpg
-image_attribution:
-  author: Alexa
-  site: Pixabay
-  url: https://pixabay.com/es/photos/pelota-pelota-antiestr%C3%A9s-emoci%C3%B3n-5586847/
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: ["psicologia"]
 draft: false

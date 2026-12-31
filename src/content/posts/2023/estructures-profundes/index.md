@@ -2,7 +2,7 @@
 title: "Estructures profundes"
 description: "Jair Domínguez"
 authors: [ "Dr. Fenilalanino" ]
-image: ./cover.webp
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: ["humor"]
 lang: ca

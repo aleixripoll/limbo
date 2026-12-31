@@ -2,10 +2,7 @@
 title: "La senda del perdedor"
 description: "Charles Bukowski"
 authors: [ "Dr. Fenilalanino" ]
-image: ./pexels-ksusha-semakina-64102.jpg
-image_attribution:
-  author: Ksusha Semakina
-  url: https://www.pexels.com/ca-es/foto/cel-camp-cami-agricultura-64102/
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: []
 draft: false

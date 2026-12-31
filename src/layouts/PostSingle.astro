@@ -17,15 +17,17 @@ const lastModifiedIso = remarkPluginFrontmatter.lastModified as string | undefin
 const isDrawingsPost = categories.some((category: string) => slugify(category) === "dibuixos");
 const isBookPost = categories.some((category: string) => slugify(category) === "literatura");
 const isPortraitCover = image && image.height > image.width;
+const isWideCover = isDrawingsPost || (image && image.width > image.height);
+const isCompactBookCover = isBookPost && !isWideCover;
 ---
 
 <section class="section pt-4 md:pt-16 lg:pt-18">
   <div class="layout-container max-w-[800px]">
     <article class="row justify-center -mx-4">
       <header class="col-12 md:col-10 post-header">
-        <div class:list={["post-heading-layout", { "post-heading-layout--portrait": isPortraitCover, "post-heading-layout--book": isBookPost && !isDrawingsPost }]}>
+        <div class:list={["post-heading-layout", { "post-heading-layout--portrait": isPortraitCover, "post-heading-layout--book": isCompactBookCover }]}>
       {(image || image_attribution) && (
-        <div class={`post-heading-cover ${isPortraitCover ? "mb-6" : "mb-4"} ${isDrawingsPost ? "flex justify-center" : ""}`}>
+        <div class={`post-heading-cover ${isPortraitCover ? "mb-6" : "mb-4"} ${isWideCover ? "flex justify-center" : ""}`}>
           {
             image && (
               <button
@@ -40,14 +42,14 @@ const isPortraitCover = image && image.height > image.width;
                 src={image}
                 widths={[320, 480, 640, 828, 1080]}
                 quality={80}
-                sizes={isBookPost && !isDrawingsPost ? "220px" : "(max-width: 640px) 100vw, 800px"}
+                sizes={isCompactBookCover ? "220px" : "(max-width: 640px) 100vw, 800px"}
                 alt={title}
                 class={
-                  isDrawingsPost
-                    ? "post-cover-image sm:rounded-lg object-scale-down mx-auto post-cover-image--drawings"
+                  isWideCover
+                    ? "post-cover-image sm:rounded-lg object-scale-down mx-auto post-cover-image--wide"
                     : "post-cover-image sm:rounded-lg h-auto w-auto max-w-full object-scale-down block mx-auto"
                 }
-                style={isDrawingsPost ? undefined : {
+                style={isWideCover ? undefined : {
                   "--post-cover-width": `${image.width}px`,
                   "--post-cover-height": `${image.height}px`,
                 }}

@@ -42,10 +42,10 @@ Collections are defined in [`src/content/config.ts`](src/content/config.ts).
 - **Authors** — `src/content/authors/<slug>/index.md`
 - **Static pages** — `src/content/pages/` (e.g. contact, 404)
 
-Book cover images for posts from 2024 onward are copied locally from the matching
-ReaderPerson posts, as are the covers for *El periodista y el asesino*,
-*El instante antes del impacto* and *Apego y psicopatología*.
-Other earlier posts retain their existing images.
+Book cover images across all years are copied locally from matching ReaderPerson
+posts. Replaced stock-photo credits are removed; article content and old assets
+are retained. Posts without a matching ReaderPerson entry, including
+*El darse cuenta*, retain their existing images.
 
 All post listings, search results and related posts use a ReaderPerson-style
 cover grid: two columns on mobile, increasing to six on wide desktop screens.
@@ -56,13 +56,18 @@ each cover can vary in height.
 UI text uses ReaderHood's Barlow font with lighter headings and compact grid
 captions; article text retains Source Serif 4.
 Dark mode uses ReaderPerson's background (`#1b2434`) and filter-field color
-(`#141d2b`). Individual book pages show smaller, uncropped covers, limited to
-220px wide and the smaller of 35vh or 320px tall; cover zoom remains available.
+(`#141d2b`). Portrait and square book covers are limited to 220px wide and the
+smaller of 35vh or 320px tall inside posts. Landscape covers use the larger artwork
+layout regardless of category; the cover grid is unchanged. Covers remain
+uncropped and cover zoom remains available.
 Post titles, descriptions and metadata align left on desktop and remain centered
 on mobile; article content alignment is unchanged.
 Book content starts with ReaderHood's subtle opening quotation mark, aligned
 with the first paragraph. Single-post covers retain their natural proportions;
 landscape titles sit directly below the image.
+Quotation-related posts mentioning "citas", "cites", "frases" or "aforismos" in
+their title or description are categorized as `Cites` instead of literature;
+other categories are preserved. They do not show the opening quotation mark.
 Year and language filters use ReaderPerson-style labeled, rounded controls.
 The inline text filter matches titles and descriptions across the full listing,
 ignoring case and accents. It works within year, language, category and tag

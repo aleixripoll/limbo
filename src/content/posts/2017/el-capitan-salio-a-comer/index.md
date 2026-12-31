@@ -2,10 +2,7 @@
 title: "El capitán salió a comer y los marineros tomaron el barco"
 description: "Charles Bukowski"
 authors: [ "Dr. Fenilalanino" ]
-image: ./pexels-pixabay-275637.jpg
-image_attribution:
-  author: Pixabay
-  url: https://www.pexels.com/ca-es/foto/fusta-barca-navegant-vaixell-275637/
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: [ "societat" ]
 draft: false

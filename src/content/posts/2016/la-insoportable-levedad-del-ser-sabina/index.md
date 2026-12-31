@@ -2,10 +2,7 @@
 title: "La insoportable levedad del ser (Sabina)"
 description: "Milan Kundera"
 authors: [ "Dr. Fenilalanino" ]
-image: ./pexels-alexander-krivitskiy-1399073.jpg
-image_attribution:
-  author: Alexander Krivitskiy
-  url: https://www.pexels.com/ca-es/foto/blanc-i-negre-persona-dona-nena-1399073/
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: [ "societat", "filosofia" ]
 draft: false

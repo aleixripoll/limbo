@@ -2,11 +2,7 @@
 title: "La civilización empática"
 description: "Jeremy Rifkin"
 authors: [ "Dr. Fenilalanino" ]
-image: ./elevators-1598431_1280.jpg
-image_attribution:
-  author: "3093594"
-  site: Pixabay
-  url: https://pixabay.com/es/photos/ascensores-berlina-1598431/
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: ["societat", "biologia"]
 draft: false

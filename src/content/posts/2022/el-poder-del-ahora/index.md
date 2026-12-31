@@ -2,10 +2,7 @@
 title: "El poder del ahora"
 description: "Eckhart Tolle"
 authors: [ "Dra. Valina" ]
-image: ./pexels-pixabay-301614.jpg
-image_attribution:
-  author: Pixabay
-  url: https://www.pexels.com/ca-es/foto/fusta-llum-clareja-lleuger-301614/
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: ["psicologia"]
 draft: false

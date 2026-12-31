@@ -2,10 +2,7 @@
 title: "El guardián entre el centeno"
 description: "J.D. Salinger"
 authors: [ "Dr. Fenilalanino" ]
-image: ./pexels-nikolett-emmert-18727478.jpg
-image_attribution:
-  author: Nikolett Emmert
-  url: https://www.pexels.com/ca-es/foto/menjar-paisatge-naturalesa-cel-18727478/
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: []
 draft: false

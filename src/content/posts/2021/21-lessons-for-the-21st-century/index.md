@@ -2,11 +2,7 @@
 title: "21 lessons for the 21st century"
 description: "Yuval Noah Harari"
 authors: ["Dra. Valina"]
-image: ./ai-generated-8965985.jpeg
-image_attribution:
-    author: RibhavAgrawal
-    site: Pixabay
-    url: https://pixabay.com/es/illustrations/ai-generado-ojo-humano-ojo-humano-8965985/
+image: ./cover.jpg
 categories: ["literatura"]
 tags: ["historia", "filosofia"]
 lang: en

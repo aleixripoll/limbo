@@ -2,11 +2,7 @@
 title: "La pesta"
 description: "Albert Camus"
 authors: [ "Dr. Fenilalanino" ]
-image: ./hubistavern-w37Tyg8bYYM-unsplash.jpg
-image_attribution:
-  author: нυвιѕ тανєяη
-  site: Unsplash
-  url: https://unsplash.com/photos/person-holding-umbrella-with-light-w37Tyg8bYYM
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: ["societat"]
 lang: ca

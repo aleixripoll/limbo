@@ -2,11 +2,7 @@
 title: "Las partículas elementales"
 description: "Michel Houellebecq"
 authors: [ "Dr. Fenilalanino" ]
-image: ./ai-generated-8408141_1280.jpg
-image_attribution:
-  author: Gerd Altmann
-  site: Pixabay
-  url: https://pixabay.com/es/illustrations/ai-generado-cerebro-explosi%C3%B3n-8408141/
+image: ./cover.jpeg
 categories: [ "literatura" ]
 tags: [ "societat" ]
 draft: false

@@ -2,10 +2,7 @@
 title: "Superviviente"
 description: "Chuck Palahniuk"
 authors: [ "Dr. Fenilalanino" ]
-image: ./pexels-austin-zhang-2441844.jpg
-image_attribution:
-  author: Austin Zhang
-  url: https://www.pexels.com/ca-es/foto/vol-volant-edificis-gratacels-2441844/
+image: ./cover.jpeg
 categories: [ "literatura" ]
 tags: [ "societat" ]
 draft: false

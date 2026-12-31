@@ -2,7 +2,7 @@
 title: "El club de la lucha"
 description: "Novela de Chuck Palahniuk, película de David Fincher."
 authors: ["Dr. Fenilalanino"]
-image: ./fight_club_edward_norton.avif
+image: ./cover.jpg
 categories: ["literatura", "cine"]
 tags: []
 draft: false

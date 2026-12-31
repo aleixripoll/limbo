@@ -2,11 +2,7 @@
 title: "El quadern gris"
 description: "Autobiografia de Josep Pla."
 authors: ["Dr. Fenilalanino"]
-image: ./dariusz-sankowski-3OiYMgDKJ6k-unsplash.webp
-image_attribution:
-    author: Dariusz Sankowski
-    site: Unsplash
-    url: https://unsplash.com/photos/flat-ray-photography-of-book-pencil-camera-and-with-lens-3OiYMgDKJ6k
+image: ./cover.jpg
 categories: ["literatura"]
 tags: []
 lang: ca

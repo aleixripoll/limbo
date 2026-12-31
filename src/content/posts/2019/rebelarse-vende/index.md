@@ -2,10 +2,7 @@
 title: "Rebelarse vende"
 description: "El negocio de la contracultura, por Joseph Heath y Andrew Potter."
 authors: ["Dr. Fenilalanino"]
-image: ./pexels-jakson-martins-3880049.jpg
-image_attribution:
-    author: Jakson Martins
-    url: https://www.pexels.com/ca-es/foto/foto-vertical-anonim-esfereidor-horripilant-3880049/
+image: ./cover.jpg
 categories: ["literatura"]
 tags: ["filosofia"]
 draft: false

@@ -2,10 +2,7 @@
 title: "He wishes for the cloths of heaven"
 description: "Poema de William Butler Yeats descobert a la pel·lícula Equilibrium."
 authors: ["Dr. Fenilalanino"]
-image: ./pexels-tobi-631986.jpg
-image_attribution:
-    author: Tobi
-    url: https://www.pexels.com/ca-es/foto/631986/
+image: ./cover.jpg
 categories: ["literatura"]
 tags: ["poesia"]
 lang: en

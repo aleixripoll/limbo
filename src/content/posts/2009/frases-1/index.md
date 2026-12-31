@@ -6,7 +6,7 @@ image: ./pexels-nitin-arya-1029141.jpg
 image_attribution:
     author: Nitin Arya
     url: https://www.pexels.com/ca-es/foto/fosc-llibre-llum-del-sol-pagines-1029141/
-categories: ["literatura"]
+categories: ["Cites"]
 tags: ["frases"]
 draft: false
 date: 2009-03-15T22:22

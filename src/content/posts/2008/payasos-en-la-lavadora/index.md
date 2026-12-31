@@ -2,11 +2,7 @@
 title: "Payasos en la lavadora"
 description: "Álex de la Iglesia"
 authors: [ "Dr. Fenilalanino" ]
-image: ./anshita-nair-Hs951eXWbow-unsplash.jpg
-image_attribution:
-  author: Anshita Nair
-  site: Unsplash
-  url: https://unsplash.com/photos/Hs951eXWbow
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: [ "societat" ]
 draft: false

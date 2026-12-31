@@ -3,7 +3,7 @@ title: "Soy una jaula"
 description: "Cites de Franz Kafka."
 authors: [ "Dr. Fenilalanino" ]
 image: ./cover.webp
-categories: [ "literatura", "dibuixos" ]
+categories: [ "Cites", "dibuixos" ]
 tags: [ "frases", "filosofia" ]
 draft: false
 date: 2022-09-11T14:18

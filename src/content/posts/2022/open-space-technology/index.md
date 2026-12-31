@@ -2,11 +2,7 @@
 title: "Open Space Technology"
 description: "Tractat sobre organitzar reunions, per Harrison Owen."
 authors: ["Dr. Fenilalanino"]
-image: ./nastuh-abootalebi-eHD8Y1Znfpk-unsplash.jpg
-image_attribution:
-    author: Nastuh Abootalebi
-    site: Unsplash
-    url: https://unsplash.com/photos/photo-of-dining-table-and-chairs-inside-room-eHD8Y1Znfpk
+image: ./cover.jpg
 categories: ["literatura"]
 tags: ["empresa"]
 lang: en

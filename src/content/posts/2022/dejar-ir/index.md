@@ -2,10 +2,7 @@
 title: "Dejar ir, de David R. Hawkins"
 description: "David R. Hawkins"
 authors: [ "Dra. Valina" ]
-image: ./pexels-min-an-715567.jpg
-image_attribution:
-  author: Min An
-  url: https://www.pexels.com/ca-es/foto/aigua-barca-llac-riu-715567/
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: ["psicologia"]
 draft: false

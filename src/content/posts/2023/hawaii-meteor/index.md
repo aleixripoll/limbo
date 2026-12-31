@@ -2,10 +2,7 @@
 title: "Hawaii Meteor"
 description: "Jair Domínguez"
 authors: [ "Dr. Fenilalanino" ]
-image: ./pexels-eberhard-grossgasteiger-1612461.jpg
-image_attribution:
-  author: eberhard grossgasteiger
-  url: https://www.pexels.com/ca-es/foto/1612461/
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: ["humor"]
 lang: ca

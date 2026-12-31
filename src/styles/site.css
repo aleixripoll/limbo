@@ -358,7 +358,7 @@
   .post-heading-cover .post-cover-image {
     aspect-ratio: auto;
   }
-  .post-cover-image:not(.post-cover-image--drawings) {
+  .post-cover-image:not(.post-cover-image--wide) {
     max-width: min(100%, var(--post-cover-width));
     max-height: min(50vh, var(--post-cover-height));
   }
@@ -418,7 +418,7 @@
     object-fit: contain;
   }
   .content--drawings img,
-  .post-cover-image--drawings {
+  .post-cover-image--wide {
     display: block;
     width: 100vw;
     height: auto;
@@ -429,7 +429,7 @@
     .content--drawings img {
       max-height: 65vh;
     }
-    .post-cover-image--drawings {
+    .post-cover-image--wide {
       max-height: 90vh;
     }
   }

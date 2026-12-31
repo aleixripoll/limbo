@@ -2,10 +2,7 @@
 title: "La insoportable levedad del ser"
 description: "Milan Kundera"
 authors: [ "Dr. Fenilalanino" ]
-image: ./pexels-pixabay-56832.jpg
-image_attribution:
-  author: Pixabay
-  url: https://www.pexels.com/ca-es/foto/carretera-naturalesa-natura-cel-56832/
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: [ "societat", "filosofia" ]
 draft: false
