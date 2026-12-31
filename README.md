@@ -72,6 +72,8 @@ Year and language filters use ReaderPerson-style labeled, rounded controls.
 The inline text filter matches titles and descriptions across the full listing,
 ignoring case and accents. It works within year, language, category and tag
 listings. Clearing it restores the current page; active searches hide pagination.
+On mobile, the text filter occupies a full row above the compact year selector,
+language selector and reset icon.
 Search queries use `?q=` and remain active when changing year or language.
 Year and language remain enabled together and can be combined with the text
 filter. Changing or clearing one filter preserves the others.
@@ -80,6 +82,10 @@ flashes during navigation.
 The reset icon clears all three filters and returns to the first page. On category
 and tag listings, it clears the text filter while keeping the current listing.
 The header search link is removed; the existing `/search` page remains available.
+The header stays visible while scrolling, with an opaque background in both themes.
+Mobile navigation shows direct Authors and Categories icons instead of a burger
+menu. Categories opens on tap and closes on selection, outside tap or Escape;
+desktop retains its text labels.
 Tags are hidden on posts and removed from header navigation; stored tag metadata
 and existing tag URLs are retained.
 Footer social icons are hidden; their configuration is retained.
