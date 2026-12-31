@@ -1,6 +1,3 @@
-//import dateFormat from "@lib/utils/dateFormat";
-import CategoryGridIcon from "@components/CategoryGridIcon";
-import { humanize } from "@lib/utils/textConverter";
 import { useEffect, useRef, useState } from "react";
 
 export type SearchItem = {
@@ -104,57 +101,35 @@ export default function SearchBar({ searchList }: Props) {
         </div>
       )}
 
-      <div className="search-results-grid">
+      <div className="post-cover-grid">
         {searchResults?.map(({ item }) => {
-          const categories = item.data.categories ?? [];
           const imageSrc = item.data.image?.src as string | undefined;
           return (
-            <article key={item.slug} className="search-result-item" data-post-slug={item.slug}>
+            <article key={item.slug} data-post-slug={item.slug}>
               <a
                 href={`${import.meta.env.BASE_URL}${item.slug}`}
-                className="search-result-card group"
+                className="post-cover-card"
                 aria-label={`Llegir article: ${item.data.title}`}
               >
-                <div className="search-result-image-container">
-                  {imageSrc ? (
+                {imageSrc ? (
                     <img
-                      className="search-result-image"
+                      className="post-cover-image"
                       src={imageSrc}
                       alt={item.data.title}
-                      width={445}
-                      height={230}
+                      width={item.data.image.width}
+                      height={item.data.image.height}
                       loading="lazy"
                     />
                   ) : (
-                    <div className="masonry-card-placeholder" aria-hidden />
+                    <div className="post-cover-placeholder" aria-hidden>
+                      {item.data.title.slice(0, 1).toUpperCase()}
+                    </div>
                   )}
-                  {imageSrc ? (
-                    <div className="search-result-overlay">
-                      <span className="search-result-read-more">Llegir més</span>
-                    </div>
-                  ) : null}
-                </div>
-
-                <div className="search-result-content">
-                  <div className="search-result-meta">
-                    <div className="search-result-categories">
-                      <CategoryGridIcon className="search-result-icon inline mr-1 h-4 w-4" />
-                      <div className="search-result-category-list">
-                        {categories.map((category: string, i: number) => (
-                          <span key={`${category}-${i}`} className="search-result-category">
-                            {humanize(category)}
-                            {i !== categories.length - 1 && ","}
-                          </span>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-
-                  <h3 className="search-result-title">{item.data.title}</h3>
-
-                  <p className="search-result-excerpt">
-                    {item.data.description ? item.data.description : item.excerpt}
-                  </p>
+                <div className="post-cover-caption">
+                  <h3 className="post-cover-title">{item.data.title}</h3>
+                  {item.data.description && (
+                    <p className="post-cover-description">{item.data.description}</p>
+                  )}
                 </div>
               </a>
             </article>

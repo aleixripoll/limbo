@@ -1,0 +1,85 @@
+---
+import { IoCloseOutline, IoSearchOutline } from "react-icons/io5/index.js";
+---
+
+<div class="post-filter-search">
+  <div class="post-filter-search-field">
+    <IoSearchOutline aria-hidden="true" />
+    <input
+      id="post-title-filter"
+      type="search"
+      placeholder="Títol o descripció"
+      aria-label="Filtra per títol o descripció"
+      data-post-search
+    />
+    <button type="button" aria-label="Esborrar el filtre" data-post-search-clear hidden>
+      <IoCloseOutline aria-hidden="true" />
+    </button>
+  </div>
+</div>
+
+<script>
+  const normalize = (value: string) => value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase().trim();
+
+  function initializePostSearch() {
+    document.querySelectorAll<HTMLInputElement>("[data-post-search]").forEach(input => {
+      if (input.dataset.searchBound) return;
+      const root = input.closest<HTMLElement>("[data-post-listing]");
+      if (!root) return;
+      input.dataset.searchBound = "true";
+      const entries = [...root.querySelectorAll<HTMLElement>(".post-cover-grid > article")].map(card => ({
+        card,
+        text: normalize(`${card.querySelector(".post-cover-title")?.textContent ?? ""} ${card.querySelector(".post-cover-description")?.textContent ?? ""}`),
+        initiallyHidden: card.hasAttribute("data-initial-hidden"),
+      }));
+      const status = root.querySelector<HTMLElement>("[data-post-search-status]");
+      const clear = root.querySelector<HTMLButtonElement>("[data-post-search-clear]");
+      const pagination = [...root.querySelectorAll<HTMLElement>(".pagination")];
+      const params = new URLSearchParams(window.location.search);
+      const yearSelect = root.querySelector<HTMLSelectElement>("[data-year-filter]");
+      const langSelect = root.querySelector<HTMLSelectElement>("[data-lang-filter]");
+      const year = params.get("year") ?? yearSelect?.selectedOptions[0]?.dataset.filterValue ?? "";
+      const language = params.get("lang") ?? langSelect?.selectedOptions[0]?.dataset.filterValue ?? "";
+      for (const [select, value] of [[yearSelect, year], [langSelect, language]] as const) {
+        if (!select) continue;
+        const option = [...select.options].find(option => option.dataset.filterValue === value);
+        if (option) select.value = option.value;
+        select.dataset.filterActive = String(Boolean(value));
+      }
+      const update = () => {
+        const query = normalize(input.value);
+        const filtering = Boolean(query || year || language);
+        let count = 0;
+        entries.forEach(entry => {
+          const matches = (!query || entry.text.includes(query))
+            && (!year || entry.card.dataset.postYear === year)
+            && (!language || entry.card.dataset.postLang === language);
+          entry.card.hidden = filtering ? !matches : entry.initiallyHidden;
+          if (!entry.card.hidden) count++;
+        });
+        pagination.forEach(nav => { nav.hidden = filtering; });
+        if (status) {
+          status.hidden = !filtering;
+          status.textContent = count ? `${count} ${count === 1 ? "resultat" : "resultats"}` : "No s’ha trobat cap article.";
+        }
+        if (clear) clear.hidden = !input.value;
+        const url = new URL(window.location.href);
+        if (query) url.searchParams.set("q", input.value.trim());
+        else url.searchParams.delete("q");
+        window.history.replaceState(window.history.state, "", url);
+        root.dataset.postFiltersReady = "true";
+      };
+      input.value = params.get("q") ?? "";
+      input.addEventListener("input", update);
+      clear?.addEventListener("click", () => {
+        input.value = "";
+        update();
+        input.focus();
+      });
+      update();
+    });
+  }
+
+  initializePostSearch();
+  document.addEventListener("astro:page-load", initializePostSearch);
+</script>

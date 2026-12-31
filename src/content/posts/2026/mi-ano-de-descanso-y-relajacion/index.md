@@ -2,7 +2,7 @@
 title: "Mi año de descanso y relajación"
 description: "Ottessa Moshfegh"
 authors: ["Dr. Fenilalanino"]
-image: ./cover_table_zoom.jpg
+image: ./cover.jpg
 categories: ["literatura"]
 tags: []
 lang: es

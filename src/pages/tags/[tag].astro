@@ -6,6 +6,8 @@ import { getTaxonomy } from "@lib/taxonomyParser.astro";
 import taxonomyFilter from "@lib/utils/taxonomyFilter";
 import { humanize } from "@lib/utils/textConverter";
 import { sortByDate } from "@lib/utils/sortFunctions";
+import PostSearch from "@components/PostSearch.astro";
+import PostFilterReset from "@components/PostFilterReset.astro";
 
 export async function getStaticPaths() {
   const tags = await getTaxonomy("posts", "tags");
@@ -28,10 +30,11 @@ const title = humanize(tag || "", { capitalizeFirst: false });
 
 <Base title={title || "Tag"}>
   <div class="section">
-    <div class="layout-container">
+    <div class="layout-container" data-post-listing>
       <p class="mb-4 text-center">Mostrant articles amb el tag</p>
       <h1 class="h2 mb-16 text-center text-primary">{title}</h1>
-      <Posts posts={sortedPosts} fluid={false} />
+      <div class="post-filter-bar"><PostSearch /><PostFilterReset href={Astro.url.pathname} /></div>
+      <Posts posts={sortedPosts} />
     </div>
   </div>
 </Base>

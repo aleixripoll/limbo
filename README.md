@@ -42,6 +42,43 @@ Collections are defined in [`src/content/config.ts`](src/content/config.ts).
 - **Authors** — `src/content/authors/<slug>/index.md`
 - **Static pages** — `src/content/pages/` (e.g. contact, 404)
 
+Book cover images for posts from 2024 onward are copied locally from the matching
+ReaderPerson posts, as are the covers for *El periodista y el asesino*,
+*El instante antes del impacto* and *Apego y psicopatología*.
+Other earlier posts retain their existing images.
+
+All post listings, search results and related posts use a ReaderPerson-style
+cover grid: two columns on mobile, increasing to six on wide desktop screens.
+Titles and descriptions remain visible below each cover on all screen sizes.
+Card titles turn yellow on hover, while pressed, or on keyboard focus.
+All covers use uniform 2:3 proportions, including landscape artwork. Text below
+each cover can vary in height.
+UI text uses ReaderHood's Barlow font with lighter headings and compact grid
+captions; article text retains Source Serif 4.
+Dark mode uses ReaderPerson's background (`#1b2434`) and filter-field color
+(`#141d2b`). Individual book pages show smaller, uncropped covers, limited to
+220px wide and the smaller of 35vh or 320px tall; cover zoom remains available.
+Post titles, descriptions and metadata align left on desktop and remain centered
+on mobile; article content alignment is unchanged.
+Book content starts with ReaderHood's subtle opening quotation mark, aligned
+with the first paragraph. Single-post covers retain their natural proportions;
+landscape titles sit directly below the image.
+Year and language filters use ReaderPerson-style labeled, rounded controls.
+The inline text filter matches titles and descriptions across the full listing,
+ignoring case and accents. It works within year, language, category and tag
+listings. Clearing it restores the current page; active searches hide pagination.
+Search queries use `?q=` and remain active when changing year or language.
+Year and language remain enabled together and can be combined with the text
+filter. Changing or clearing one filter preserves the others.
+Query filters are applied before the listing is shown, avoiding unfiltered-card
+flashes during navigation.
+The reset icon clears all three filters and returns to the first page. On category
+and tag listings, it clears the text filter while keeping the current listing.
+The header search link is removed; the existing `/search` page remains available.
+Tags are hidden on posts and removed from header navigation; stored tag metadata
+and existing tag URLs are retained.
+Footer social icons are hidden; their configuration is retained.
+
 Markdown uses **remark-toc** with heading `Taula de continguts` (see `astro.config.mjs`). Default locale for i18n is Catalan (`ca`), with `es` and `en` also listed in config.
 
 ## Deployment

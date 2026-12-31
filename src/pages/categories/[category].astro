@@ -7,6 +7,8 @@ import taxonomyFilter from "@lib/utils/taxonomyFilter";
 import { humanize } from "@lib/utils/textConverter";
 import { sortByDate } from "@lib/utils/sortFunctions";
 import { BiCategoryAlt } from "react-icons/bi/index.js";
+import PostSearch from "@components/PostSearch.astro";
+import PostFilterReset from "@components/PostFilterReset.astro";
 
 export async function getStaticPaths() {
   const categories = await getTaxonomy("posts", "categories");
@@ -25,12 +27,11 @@ const filterByCategory = taxonomyFilter(posts, "categories", category);
 const sortedPosts = sortByDate(filterByCategory);
 
 const title = humanize(category || "");
-const isGallery = category === "dibuixos";
 ---
 
 <Base title={title || "Category"}>
   <div class="section">
-    <div class="layout-container">
+    <div class="layout-container" data-post-listing>
       <div class="mt-8 mb-12 flex items-center gap-3">
         <a
           href={import.meta.env.BASE_URL}
@@ -47,7 +48,8 @@ const isGallery = category === "dibuixos";
           {title}
         </h1>
       </div>
-      <Posts posts={sortedPosts} fluid={false} variant={isGallery ? "gallery" : "default"} className={isGallery ? undefined : "post-grid--rows"} />
+      <div class="post-filter-bar"><PostSearch /><PostFilterReset href={Astro.url.pathname} /></div>
+      <Posts posts={sortedPosts} />
     </div>
   </div>
 </Base>
