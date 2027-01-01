@@ -27,7 +27,7 @@ const isCompactBookCover = isBookPost && !isWideCover;
       <header class="col-12 md:col-10 post-header mb-12 md:mb-0">
         <div class:list={["post-heading-layout", { "post-heading-layout--portrait": isPortraitCover, "post-heading-layout--book": isCompactBookCover }]}>
       {(image || image_attribution) && (
-        <div class={`post-heading-cover ${isPortraitCover ? "mb-6" : "mb-4"} ${isWideCover ? "flex justify-center" : ""}`}>
+        <div class={`post-heading-cover ${isPortraitCover ? "mb-6" : "mb-4"} ${isWideCover ? "flex flex-col items-center" : ""}`}>
           {
             image && (
               <button
