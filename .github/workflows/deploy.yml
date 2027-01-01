@@ -1,11 +1,8 @@
 name: Deploy to GitHub Pages
 
 on:
-  # Trigger the workflow every time you push to the `main` branch
-  # Using a different branch name? Replace `main` with your branch’s name
   push:
     branches: [ main ]
-  # Allows you to run this workflow manually from the Actions tab on GitHub.
   workflow_dispatch:
 
 # Allow this job to clone the repo and create a page deployment
@@ -17,6 +14,9 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      DEPLOY_SITE_URL: https://${{ github.repository_owner }}.github.io
+      DEPLOY_BASE_PATH: /${{ github.event.repository.name }}/
     steps:
       - name: Checkout your repository using git
         uses: actions/checkout@v7

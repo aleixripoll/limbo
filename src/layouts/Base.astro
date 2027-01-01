@@ -32,6 +32,10 @@ const { title, meta_title, description, image, noindex, canonical } =
   Astro.props;
 
 const siteUrl = Astro.site?.origin ?? config.site.base_url;
+const metaImageUrl = new URL(
+  image || `${import.meta.env.BASE_URL}${config.metadata.meta_image.replace(/^\/+/, "")}`,
+  siteUrl,
+).href;
 
 const themeColors = theme.colors.default.theme_color;
 function hexToRgbChannels(hex: string) {
@@ -187,17 +191,13 @@ const primaryVarsCss = `:root{--color-primary-rgb:${primaryRgbLight}}html.dark{-
     <!-- og-image -->
     <meta
       property="og:image"
-      content={`${siteUrl}${
-        image ? image : config.metadata.meta_image
-      }`}
+      content={metaImageUrl}
     />
 
     <!-- twitter-image -->
     <meta
       name="twitter:image"
-      content={`${siteUrl}${
-        image ? image : config.metadata.meta_image
-      }`}
+      content={metaImageUrl}
     />
     <meta name="twitter:card" content="summary_large_image" />
 
