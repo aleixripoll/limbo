@@ -10,7 +10,7 @@ categories: ["literatura"]
 tags: ["poesia"]
 lang: ca
 draft: false
-date: 2022-09-01T07:35
+date: 2022-09-01
 ---
 
 Ara que estic ben sol i és nit a fora\

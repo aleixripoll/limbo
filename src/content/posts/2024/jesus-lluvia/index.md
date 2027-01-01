@@ -6,5 +6,5 @@ image: ./jesus_pluja.webp
 categories: ["dibuixos"]
 tags: []
 draft: false
-date: 2024-08-05T13:30
+date: 2024-08-05
 ---

@@ -6,7 +6,7 @@ image: ./cover.jpg
 categories: [ "literatura" ]
 tags: [ "humor", "societat" ]
 draft: false
-date: 2022-10-30T07:03
+date: 2022-10-30
 ---
 
 Después de unos cuantos fracasos de pareja, preferí salir con hombres de lugares lejanos. Milán. Ámsterdam. Suecia.

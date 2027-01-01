@@ -7,7 +7,7 @@ categories: ["literatura"]
 tags: ["empresa"]
 lang: en
 draft: false
-date: 2022-09-02T07:20
+date: 2022-09-02
 ---
 
 Behavior at an Open Space gathering is guided by four principles and one law.

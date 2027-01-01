@@ -7,7 +7,7 @@ categories: ["jocs"]
 tags: ["humor"]
 lang: en
 draft: false
-date: 2012-11-12T21:13
+date: 2012-11-12
 ---
 
 &mdash; How's the flow tonight?

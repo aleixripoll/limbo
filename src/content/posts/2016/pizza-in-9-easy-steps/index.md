@@ -6,6 +6,6 @@ categories: [ "Dibuixos" ]
 tags: ["pòster", "recepta"]
 lang: en
 image: ./pizza_poster.webp
-date: 2016-01-17T19:15
+date: 2016-01-17
 draft: false
 ---

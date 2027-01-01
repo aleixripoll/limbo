@@ -7,7 +7,7 @@ categories: ["literatura"]
 tags: []
 lang: ca
 draft: false
-date: 2019-04-04T18:13
+date: 2019-04-04
 ---
 
 A la biblioteca, un dia Climent em preguntà:

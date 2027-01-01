@@ -7,7 +7,7 @@ categories: ["literatura"]
 tags: ["poesia"]
 lang: en
 draft: false
-date: 2008-05-31T11:32
+date: 2008-05-31
 ---
 
 Had I the heavens’ embroidered cloths,\

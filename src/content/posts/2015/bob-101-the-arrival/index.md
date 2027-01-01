@@ -6,5 +6,5 @@ categories: [ "Dibuixos" ]
 tags: []
 lang: en
 image: ./bob1_subway.webp
-date: 2015-07-01T18:06
+date: 2015-07-01
 ---

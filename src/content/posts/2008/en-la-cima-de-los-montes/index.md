@@ -6,7 +6,7 @@ image: ./cover.jpg
 categories: [ "literatura" ]
 tags: ["filosofia"]
 draft: false
-date: 2008-06-09T12:13
+date: 2008-06-09
 ---
 
 ### En la cima de los montes

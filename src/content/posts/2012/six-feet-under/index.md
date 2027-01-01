@@ -11,7 +11,7 @@ categories: ["cine"]
 tags: ["tv"]
 lang: en
 draft: false
-date: 2012-01-08T17:38
+date: 2012-01-08
 ---
 
 &mdash; You know what I think?

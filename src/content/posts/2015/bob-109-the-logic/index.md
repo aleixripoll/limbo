@@ -5,5 +5,5 @@ categories: [ "Dibuixos" ]
 tags: []
 lang: en
 image: ./bob9_logic.webp
-date: 2015-09-14T10:06
+date: 2015-09-14
 ---

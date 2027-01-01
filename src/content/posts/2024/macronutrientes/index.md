@@ -11,7 +11,7 @@ categories: [ "apunts" ]
 tags: ["biologia", "química", "nutrició"]
 lang: ca
 draft: false
-date: 2024-03-16T19:00
+date: 2024-03-16
 ---
 
 ## Taula de continguts

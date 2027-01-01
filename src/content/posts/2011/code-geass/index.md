@@ -7,7 +7,7 @@ categories: ["cine"]
 tags: ["tv", "anime"]
 lang: en
 draft: false
-date: 2011-06-06T21:25
+date: 2011-06-06
 ---
 
 > False tears bring pain to those around you. A false smile brings pain to oneself.

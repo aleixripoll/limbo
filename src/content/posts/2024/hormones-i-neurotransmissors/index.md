@@ -7,7 +7,7 @@ categories: ["apunts", "dibuixos"]
 tags: ["neurociència"]
 lang: ca
 draft: false
-date: 2024-03-19T16:00
+date: 2024-03-19
 ---
 
 ## Taula de continguts

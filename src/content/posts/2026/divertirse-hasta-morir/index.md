@@ -7,7 +7,7 @@ categories: ["literatura"]
 tags: []
 lang: es
 draft: false
-date: 2026-05-09T17:00
+date: 2026-05-09
 ---
 
 El telégrafo llevó a cabo un ataque a tres bandas sobre la definición tipográfica del discurso, introduciendo a gran escala la irrelevancia, la impotencia y la incoherencia. Estos demonios del discurso surgieron debido a que el telégrafo dio una forma de legitimidad a la idea de la información libre de su contexto; esto es, a la idea de que el valor de la información no necesitaba estar sujeto a ninguna función que pudiera ser útil en la acción y en la toma de decisiones sociales y políticas, sino que podía estar meramente ligado a su novedad, al interés y a la curiosidad. El telégrafo convirtió la información en un producto de consumo, una «cosa» que se podía comprar o vender sin tener en cuenta sus usos o su significado.

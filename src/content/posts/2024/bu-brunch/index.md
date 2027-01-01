@@ -5,6 +5,6 @@ image: "./bu.png"
 categories: [ "dibuixos" ]
 lang: en
 draft: false
-date: 2024-08-11T18:00
+date: 2024-08-11
 ---
 

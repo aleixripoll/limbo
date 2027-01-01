@@ -10,7 +10,7 @@ image_attribution:
 categories: ["Cites"]
 tags: ["frases"]
 draft: false
-date: 2009-04-04T23:09
+date: 2009-04-04
 ---
 
 El hombre razonable se adapta constantemente al mundo. El hombre no razonable quiere que el mundo se adapte a él. Por consiguiente, el progreso depende del hombre no razonable.\

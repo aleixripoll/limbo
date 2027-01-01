@@ -7,7 +7,7 @@ categories: ["cine"]
 tags: ["peli", "humor"]
 lang: en
 draft: false
-date: 2013-08-23T15:53
+date: 2013-08-23
 ---
 
 &mdash; They're gonna cancel Latin. They've got to make room for Japanese.

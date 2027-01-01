@@ -6,7 +6,7 @@ image: ./cover.jpg
 categories: [ "literatura" ]
 tags: ["societat", "biologia"]
 draft: false
-date: 2013-07-14T14:53
+date: 2013-07-14
 ---
 
 

@@ -6,5 +6,5 @@ image: ./jesus_estrellas.webp
 categories: ["dibuixos"]
 tags: []
 draft: false
-date: 2024-07-20T13:30
+date: 2024-07-20
 ---

@@ -6,7 +6,7 @@ image: ./cover.jpeg
 categories: [ "literatura", "cine" ]
 tags: [ "societat" ]
 draft: false
-date: 2008-06-14T15:35
+date: 2008-06-14
 ---
 
 

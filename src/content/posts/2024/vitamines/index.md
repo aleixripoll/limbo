@@ -7,7 +7,7 @@ categories: ["apunts", "dibuixos"]
 tags: ["vitamines", "nutrició"]
 lang: ca
 draft: false
-date: 2024-02-07T07:00
+date: 2024-02-07
 ---
 
 ## Taula de continguts

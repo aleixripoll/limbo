@@ -9,7 +9,7 @@ image_attribution:
 categories: ["Cites"]
 tags: ["frases"]
 draft: false
-date: 2009-03-15T22:22
+date: 2009-03-15
 ---
 
 A algunos hombres los disfraces no los disfrazan, sino los revelan. Cada uno se disfraza de aquello que es por dentro.\

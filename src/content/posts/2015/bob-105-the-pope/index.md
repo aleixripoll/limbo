@@ -6,5 +6,5 @@ categories: [ "Dibuixos" ]
 tags: []
 lang: en
 image: ./bob5_religion.webp
-date: 2015-07-26T14:06
+date: 2015-07-26
 ---

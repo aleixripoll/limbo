@@ -6,7 +6,7 @@ image: ./cover.webp
 categories: [ "Cites", "dibuixos" ]
 tags: [ "frases", "filosofia" ]
 draft: false
-date: 2022-09-11T14:18
+date: 2022-09-11
 ---
 
 > A partir de cierto punto no hay retorno. Ese es el punto que hay que alcanzar.

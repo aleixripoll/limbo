@@ -7,7 +7,7 @@ categories: ["apunts", "dibuixos"]
 tags: ["nutrició", "pa", "gluten"]
 lang: ca
 draft: false
-date: 2024-02-27T07:00
+date: 2024-02-27
 ---
 
 # Taula de continguts

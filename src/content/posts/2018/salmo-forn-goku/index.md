@@ -6,6 +6,6 @@ categories: ["Dibuixos"]
 tags: ["pòster", "recepta"]
 lang: ca
 image: ./salmo_forn.webp
-date: 2018-04-04T19:47
+date: 2018-04-04
 draft: false
 ---

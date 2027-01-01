@@ -6,7 +6,7 @@ image: ./cover.webp
 categories: ["Cites"]
 tags: ["frases"]
 draft: false
-date: 2008-06-05T10:47
+date: 2008-06-05
 ---
 
 > La mujer representa el triunfo de la materia sobre la inteligencia; de la misma manera que el hombre representa el triunfo de la inteligencia sobre la moral.

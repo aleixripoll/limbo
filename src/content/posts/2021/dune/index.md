@@ -6,7 +6,7 @@ image: ./cover.jpg
 categories: [ "literatura", "cine" ]
 tags: [ "filosofia", "ciència ficció" ]
 draft: false
-date: 2021-12-16T15:21
+date: 2021-12-16
 ---
 
 Jessica volvió a perder la calma. Sintió el castañeo de sus dientes y los apretó con fuerza. Luego oyó cómo Paul recitaba la letanía con voz baja y calmada:

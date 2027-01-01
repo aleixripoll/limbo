@@ -6,7 +6,7 @@ image: ./cover.jpg
 categories: [ "literatura" ]
 tags: ["filosofia"]
 draft: false
-date: 2011-05-14T11:39
+date: 2011-05-14
 ---
 
 Es difícil vivir con hombres, porque callar es muy difícil.

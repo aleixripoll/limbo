@@ -7,7 +7,7 @@ categories: ["apunts", "dibuixos"]
 tags: ["nutrició"]
 lang: ca
 draft: false
-date: 2024-02-09T07:00
+date: 2024-02-09
 ---
 
 ## Taula de continguts

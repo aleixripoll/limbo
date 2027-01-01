@@ -7,7 +7,7 @@ categories: ["cine"]
 tags: ["tv", "anime", "filosofia"]
 lang: en
 draft: false
-date: 2009-04-01T23:05
+date: 2009-04-01
 ---
 
 Sweet is sleep to me\
