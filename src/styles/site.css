@@ -538,7 +538,7 @@
     @apply text-dark dark:text-stone-200;
     font-size: 1rem;
     font-weight: 500;
-    line-height: 1.1;
+    line-height: 1.2;
     margin: 0;
   }
   .post-cover-card:active .post-cover-title,
