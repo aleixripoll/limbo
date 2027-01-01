@@ -7,10 +7,12 @@ import config from "./src/config/config.json";
 import { remarkModifiedTime } from "./src/lib/utils/remarkModifiedTime.mjs";
 import remarkToc from "remark-toc";
 
+const vercelDomain = process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL;
+
 // https://astro.build/config
 export default defineConfig({
-  site: config.site.base_url,
-  base: config.site.base_path ? config.site.base_path : "/",
+  site: process.env.DEPLOY_SITE_URL || (vercelDomain ? `https://${vercelDomain}` : config.site.base_url),
+  base: process.env.DEPLOY_BASE_PATH || config.site.base_path || "/",
   trailingSlash: "ignore",
   compressHTML: true,
   i18n: {
