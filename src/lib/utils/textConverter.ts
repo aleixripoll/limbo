@@ -12,7 +12,7 @@ export const slugify = (content: string) => {
 export const markdownify = (content: string) => {
   if (!content) return null;
 
-  return marked.parseInline(content);
+  return marked.parseInline(content, { async: false });
 };
 
 // humanize

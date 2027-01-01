@@ -1,6 +1,6 @@
 ---
 title: "El pensador"
-description: "No pensis tant."
+description: "No pensis."
 image: ./pensa.webp
 categories: [ "dibuixos" ]
 draft: false

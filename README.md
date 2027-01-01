@@ -4,14 +4,22 @@ Personal blog built with [Astro](https://astro.build/), deployed to GitHub Pages
 
 ## Stack
 
-- **Astro** 5 (content collections, MDX, View Transitions)
-- **Tailwind CSS** 3 and Sass for styles
-- **React** for interactive pieces (search, Disqus, icons)
-- **Fuse.js** for client-side search
+- **Astro** 7 (content collections, MDX, View Transitions)
+- **Tailwind CSS** 4 with PostCSS for styles
+- **React** 19 for Disqus and icons
+- **TypeScript** 7.1 compiler, with the TypeScript 6 API for Astro's checker
 
 ## Requirements
 
-- Node.js LTS (matches Astro’s [supported versions](https://docs.astro.build/en/install-and-setup/#prerequisites))
+- Node.js 24 or newer (see `engines.node` in `package.json`)
+- GitHub Actions builds with Node.js 26.
+
+TypeScript uses two npm aliases: `@typescript/native` supplies the latest `tsc`
+compiler; `typescript` resolves to `@typescript/typescript6` for tools such as
+`astro check` that still require the TypeScript 6 API.
+The tsconfig explicitly preserves Astro's strict compiler settings without
+external config inheritance, avoiding IDE dependency-file resolution errors.
+Obsolete synthetic-default-import configuration is omitted.
 
 ## Scripts
 
@@ -62,6 +70,7 @@ layout regardless of category; the cover grid is unchanged. Covers remain
 uncropped and cover zoom remains available.
 Post titles, descriptions and metadata align left on desktop and remain centered
 on mobile; article content alignment is unchanged.
+Mobile posts leave a 48px gap between the heading metadata and article content.
 Book content starts with ReaderHood's subtle opening quotation mark, aligned
 with the first paragraph. Single-post covers retain their natural proportions;
 landscape titles sit directly below the image.
@@ -81,7 +90,7 @@ Query filters are applied before the listing is shown, avoiding unfiltered-card
 flashes during navigation.
 The reset icon clears all three filters and returns to the first page. On category
 and tag listings, it clears the text filter while keeping the current listing.
-The header search link is removed; the existing `/search` page remains available.
+The standalone `/search` route is removed; search uses the inline listing filter.
 The header stays visible while scrolling, with an opaque background in both themes.
 Mobile navigation shows direct Authors and Categories icons instead of a burger
 menu. Categories opens on tap and closes on selection, outside tap or Escape;
