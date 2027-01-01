@@ -22,14 +22,7 @@
   },
 
   "params": {
-    "contact_form_action": "#",
     "copyright": "limbo"
-  },
-
-  "contactinfo": {
-    "address": "No adress",
-    "email": "nomail@gmail.com",
-    "phone": "555-123-456"
   },
 
   "disqus": {

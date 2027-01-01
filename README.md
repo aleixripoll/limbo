@@ -40,18 +40,17 @@ Obsolete synthetic-default-import configuration is omitted.
 
 ## Content
 
-Collections are defined in [`src/content/config.ts`](src/content/config.ts).
+Collections are defined in [`src/content.config.ts`](src/content.config.ts).
 
 - **Posts** — `src/content/posts/<year>/<slug>/index.md` (or `.mdx`). Frontmatter includes `title`, `date`, `categories`, `tags`, `authors`, optional `image`, `draft`, etc.
 - **Authors** — `src/content/authors/<slug>/index.md`
-- **Static pages** — `src/content/pages/` (e.g. contact, 404)
+- **Static pages** — `src/content/pages/` (e.g. 404)
 
 Markdown uses **remark-toc** with heading `Taula de continguts` (see `astro.config.mjs`). Default locale for i18n is Catalan (`ca`), with `es` and `en` also listed in config.
 
 ## Deployment
 
 - **GitHub Pages**: `base_path` in `config.json` must match the repository path (e.g. `/limbo/`).
-- **Netlify**: [`netlify.toml`](netlify.toml) publishes `dist/`. If you use npm and `package-lock.json`, set the build command to `npm run build` in the Netlify UI (or align `netlify.toml`) so it matches your package manager.
 
 ## License
 
