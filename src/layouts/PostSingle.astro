@@ -1,6 +1,8 @@
 ---
 import { Image } from "astro:assets";
 import { render } from "astro:content";
+import type { CollectionEntry } from "astro:content";
+import { FiBookOpen, FiChevronLeft, FiChevronRight, FiGrid } from "react-icons/fi";
 //import Share from "@components/Share.astro";
 // getSinglePage import removed (not used)
 import dateFormat from "@lib/utils/dateFormat";
@@ -9,7 +11,12 @@ import CategoryGridIcon from "@components/CategoryGridIcon";
 import { BiCalendar, BiPlus, BiSolidChevronUpCircle, BiX } from "react-icons/bi";
 import Disqus from "@components/Disqus";
 //const allAuthors = await getSinglePage("authors");
-const { post } = Astro.props;
+interface Props {
+  post: CollectionEntry<"posts">;
+  previousPost?: CollectionEntry<"posts">;
+  nextPost?: CollectionEntry<"posts">;
+}
+const { post, previousPost, nextPost } = Astro.props;
 const { Content, remarkPluginFrontmatter } = await render(post);
 const { title, description, categories, image, image_attribution, date } = post.data;
 
@@ -19,12 +26,45 @@ const isBookPost = categories.some((category: string) => slugify(category) === "
 const isPortraitCover = image && image.height > image.width;
 const isWideCover = isDrawingsPost || (image && image.width > image.height);
 const isCompactBookCover = isBookPost && !isWideCover;
+const navigationClass = "inline-flex h-10 items-center justify-center rounded-lg text-gray-500 transition-colors hover:bg-gray-100 hover:text-primary dark:text-gray-400 dark:hover:bg-white/5 dark:hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary";
 ---
 
 <section class="section pt-4 md:pt-16 lg:pt-18">
   <div class="layout-container max-w-[800px]">
     <article class="row justify-center -mx-4">
       <header class="col-12 md:col-10 post-header mb-12 md:mb-0">
+        <div class="mb-6 flex items-center justify-between">
+          <a href={import.meta.env.BASE_URL} data-post-return class={`${navigationClass} w-16 gap-1.5`}
+            aria-label="Torna als articles" title="Torna als articles">
+            <FiChevronLeft className="h-5 w-5" aria-hidden="true" />
+            <FiGrid className="h-5 w-5" aria-hidden="true" />
+          </a>
+          <nav class="flex items-center gap-1" aria-label="Navegació entre articles">
+            {previousPost ? (
+              <a href={`${import.meta.env.BASE_URL}${previousPost.id}`} class={`${navigationClass} w-10`}
+                aria-label={`Article anterior: ${previousPost.data.title}`} title={`Article anterior: ${previousPost.data.title}`}>
+                <FiChevronLeft className="h-5 w-5" aria-hidden="true" />
+              </a>
+            ) : (
+              <span class={`${navigationClass} w-10 pointer-events-none opacity-30`} aria-hidden="true">
+                <FiChevronLeft className="h-5 w-5" />
+              </span>
+            )}
+            <span class="inline-flex h-10 w-6 items-center justify-center text-gray-500 dark:text-gray-400" aria-hidden="true">
+              <FiBookOpen className="h-5 w-5" />
+            </span>
+            {nextPost ? (
+              <a href={`${import.meta.env.BASE_URL}${nextPost.id}`} class={`${navigationClass} w-10`}
+                aria-label={`Article següent: ${nextPost.data.title}`} title={`Article següent: ${nextPost.data.title}`}>
+                <FiChevronRight className="h-5 w-5" aria-hidden="true" />
+              </a>
+            ) : (
+              <span class={`${navigationClass} w-10 pointer-events-none opacity-30`} aria-hidden="true">
+                <FiChevronRight className="h-5 w-5" />
+              </span>
+            )}
+          </nav>
+        </div>
         <div class:list={["post-heading-layout", { "post-heading-layout--portrait": isPortraitCover, "post-heading-layout--book": isCompactBookCover }]}>
       {(image || image_attribution) && (
         <div class={`post-heading-cover ${isPortraitCover ? "mb-6" : "mb-4"} ${isWideCover ? "flex flex-col items-center" : ""}`}>
@@ -61,8 +101,8 @@ const isCompactBookCover = isBookPost && !isWideCover;
             )
           }
           {image_attribution && (
-              <a target="_blank" href={post.data.image_attribution.url} class="attribution">
-                Foto de {post.data.image_attribution.author} a {post.data.image_attribution.site}
+              <a target="_blank" href={image_attribution.url} class="attribution">
+                Foto de {image_attribution.author} a {image_attribution.site}
               </a>
           )}
         </div>

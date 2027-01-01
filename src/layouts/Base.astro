@@ -211,5 +211,26 @@ const primaryVarsCss = `:root{--color-primary-rgb:${primaryRgbLight}}html.dark{-
       <slot />
     </main>
     <Footer />
+    <script>
+      document.addEventListener("astro:before-preparation", () => {
+        if (document.querySelector("[data-post-listing]")) {
+          sessionStorage.setItem("lastPostsUrl", `${window.location.pathname}${window.location.search}`);
+        }
+      });
+
+      function updatePostReturnLink() {
+        const link = document.querySelector<HTMLAnchorElement>("[data-post-return]");
+        if (!link) return;
+        const savedUrl = sessionStorage.getItem("lastPostsUrl");
+        if (!savedUrl || !/^\/(?![\/\\])/.test(savedUrl)) return;
+        const url = new URL(savedUrl, window.location.origin);
+        if (url.origin === window.location.origin && url.pathname.startsWith(import.meta.env.BASE_URL)) {
+          link.href = url.href;
+        }
+      }
+
+      updatePostReturnLink();
+      document.addEventListener("astro:page-load", updatePostReturnLink);
+    </script>
   </body>
 </html>

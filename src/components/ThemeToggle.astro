@@ -2,7 +2,7 @@
 ---
 
 <button id="themeToggle" class="inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-lg text-text transition-colors dark:text-light focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" type="button" aria-label="Activa el mode fosc" title="Activa el mode fosc">
-  <svg width="20" height="20" class="opacity-80" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+  <svg width="20" height="20" class="opacity-80" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="0.4" stroke-linejoin="round" aria-hidden="true">
     <path
       class="sun"
       fill-rule="evenodd"
@@ -23,30 +23,37 @@
   }
   .sun {
     fill: transparent;
+    stroke: transparent;
     transition: transform 1.0s;
     transform-origin: center;
   }
   .moon {
     fill: currentColor;
+    stroke: currentColor;
     transition: transform 1.0s;
     transform-origin: center;
   }
   :global(.dark) .sun {
     fill: currentColor;
+    stroke: currentColor;
   }
   :global(.dark) .moon {
     fill: transparent;
+    stroke: transparent;
   }
   @media only screen and (min-width: 768px) {
     #themeToggle:hover .moon {
       fill: #0ea5e9;
+      stroke: #0ea5e9;
       transform: rotate(120deg);
     }
     :global(.dark) #themeToggle:hover .moon {
       fill: transparent;
+      stroke: transparent;
     }
     :global(.dark) #themeToggle:hover .sun {
       fill: #fbbf24;
+      stroke: #fbbf24;
       transform: rotate(90deg);
     }
   }
