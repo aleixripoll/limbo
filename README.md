@@ -43,11 +43,11 @@ this branch.
 
 ## Content
 
-Collections are defined in [`src/content/config.ts`](src/content/config.ts).
+Collections are defined in [`src/content.config.ts`](src/content.config.ts).
 
 - **Posts** — `src/content/posts/<year>/<slug>/index.md` (or `.mdx`). Frontmatter includes `title`, `date`, `categories`, `tags`, `authors`, optional `image`, `draft`, etc.
 - **Authors** — `src/content/authors/<slug>/index.md`
-- **Static pages** — `src/content/pages/` (e.g. contact, 404)
+- **Static pages** — `src/content/pages/` (e.g. 404)
 
 Markdown uses **remark-toc** with heading `Taula de continguts` (see `astro.config.mjs`). Default locale for i18n is Catalan (`ca`), with `es` and `en` also listed in config.
 
@@ -60,7 +60,6 @@ Markdown uses **remark-toc** with heading `Taula de continguts` (see `astro.conf
   Sitemap and social metadata use `VERCEL_PROJECT_PRODUCTION_URL`, or `VERCEL_URL`
   if the production domain is unavailable. Local builds use `http://localhost:4321`.
 - **GitHub Pages**: Use `main`, which retains the `/limbo/` base path and existing workflow.
-- **Netlify**: [`netlify.toml`](netlify.toml) publishes `dist/`. If you use npm and `package-lock.json`, set the build command to `npm run build` in the Netlify UI (or align `netlify.toml`) so it matches your package manager.
 
 ## License
 
