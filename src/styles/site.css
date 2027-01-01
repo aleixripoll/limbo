@@ -542,7 +542,7 @@
   }
   .post-cover-card:active .post-cover-title,
   .post-cover-card:focus-visible .post-cover-title {
-    color: #fbbf24;
+    @apply text-[#e34b27] dark:text-amber-400;
   }
   .post-cover-description {
     @apply text-gray-500 dark:text-gray-400;
@@ -560,7 +560,7 @@
       transform: translateY(-4px);
     }
     .post-cover-card:hover .post-cover-title {
-      color: #fbbf24;
+      @apply text-[#e34b27] dark:text-amber-400;
     }
   }
   @media (prefers-reduced-motion: reduce) {
