@@ -5,5 +5,5 @@ categories: [ "Dibuixos" ]
 tags: []
 lang: en
 image: ./bob4_selfie.webp
-date: 2015-08-24T15:06
+date: 2015-07-16T15:06
 ---

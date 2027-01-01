@@ -5,5 +5,5 @@ categories: [ "Dibuixos" ]
 tags: []
 lang: en
 image: ./bob6_social_contract.webp
-date: 2015-08-24T13:06
+date: 2015-08-04T13:06
 ---

@@ -6,5 +6,5 @@ categories: [ "Dibuixos" ]
 tags: []
 lang: en
 image: ./bob8_love.webp
-date: 2015-08-24T11:06
+date: 2015-08-17T11:06
 ---
