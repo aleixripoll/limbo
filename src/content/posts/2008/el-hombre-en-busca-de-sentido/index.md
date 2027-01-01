@@ -2,11 +2,7 @@
 title: "El hombre en busca de sentido"
 description: "Psicología en un campo de concentración, por Viktor Frankl."
 authors: ["Dr. Fenilalanino"]
-image: ./aditya-vyas-uG7SdA0VXhM-unsplash.jpg
-image_attribution:
-  author: Aditya Vyas
-  site: Unsplash
-  url: https://unsplash.com/photos/bird-on-tree-uG7SdA0VXhM
+image: ./cover.jpg
 categories: ["literatura"]
 tags: ["psicologia"]
 draft: false

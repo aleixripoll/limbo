@@ -2,10 +2,7 @@
 title: "Los renglones torcidos de Dios"
 description: "Torcuato Luca de Tena"
 authors: [ "Dra. Valina" ]
-image: ./pexels-george-becker-136351.jpg
-image_attribution:
-  author: George Becker
-  url: https://www.pexels.com/ca-es/foto/136351/
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: [ "psicologia" ]
 draft: false

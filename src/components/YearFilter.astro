@@ -1,6 +1,4 @@
 ---
-import { BiCalendar } from "react-icons/bi/index.js";
-
 interface Props {
   baseUrl: string;
   years: number[];
@@ -13,32 +11,38 @@ interface Props {
 
 const { baseUrl, years, currentYear, allHref, disabled = false } = Astro.props;
 ---
-<div class:list={["year-filter mb-4 flex flex-wrap items-center gap-2", disabled && "opacity-50"]}>
-  <span class="inline-flex shrink-0 items-center text-(--color-muted) mr-1" title="Any" aria-hidden="true">
-    <BiCalendar className="h-[18px] w-[18px]" />
-  </span>
+<label class:list={["post-filter-control post-filter-control--year", disabled && "opacity-50"]}>
+  <span>Any</span>
   <div class="filter-select-wrap">
     <select
       class:list={["filter-select", disabled && "cursor-not-allowed"]}
       aria-label="Filter by year"
+      data-filter-active={currentYear !== null}
       data-year-filter
       disabled={disabled}
     >
-      <option value={allHref ?? baseUrl} {...(currentYear === null && { selected: true })}>Tots</option>
+      <option value={allHref ?? baseUrl} data-filter-value="" {...(currentYear === null && { selected: true })}>Tots</option>
       {years.map((y) => (
-        <option value={`${baseUrl}year/${y}/`} {...(currentYear === y && { selected: true })}>
+        <option value={`${baseUrl}year/${y}/`} data-filter-value={y} {...(currentYear === y && { selected: true })}>
           {y}
         </option>
       ))}
     </select>
   </div>
-</div>
+</label>
 <script>
   // Delegated listener: survives astro view transitions (scripts run once; DOM is swapped).
   document.addEventListener("change", (e) => {
     const target = e.target;
     if (!(target instanceof HTMLSelectElement)) return;
     if (!target.matches("[data-year-filter]")) return;
-    if (target.value) window.location.href = target.value;
+    if (target.value) {
+      const url = new URL(target.value, window.location.href);
+      const query = new URLSearchParams(window.location.search).get("q");
+      if (query) url.searchParams.set("q", query);
+      const language = document.querySelector<HTMLSelectElement>("[data-lang-filter]")?.selectedOptions[0]?.dataset.filterValue;
+      if (language) url.searchParams.set("lang", language);
+      window.location.href = url.href;
+    }
   });
 </script>

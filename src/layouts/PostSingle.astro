@@ -6,25 +6,28 @@ import { render } from "astro:content";
 import dateFormat from "@lib/utils/dateFormat";
 import { humanize, markdownify, slugify } from "@lib/utils/textConverter";
 import CategoryGridIcon from "@components/CategoryGridIcon";
-import { BiCalendar, BiPlus, BiSolidChevronUpCircle, BiX } from "react-icons/bi/index.js";
+import { BiCalendar, BiPlus, BiSolidChevronUpCircle, BiX } from "react-icons/bi";
 import Disqus from "@components/Disqus";
 //const allAuthors = await getSinglePage("authors");
 const { post } = Astro.props;
 const { Content, remarkPluginFrontmatter } = await render(post);
-const { title, description, categories, image, image_attribution, date, tags } = post.data;
+const { title, description, categories, image, image_attribution, date } = post.data;
 
 const lastModifiedIso = remarkPluginFrontmatter.lastModified as string | undefined;
 const isDrawingsPost = categories.some((category: string) => slugify(category) === "dibuixos");
+const isBookPost = categories.some((category: string) => slugify(category) === "literatura");
 const isPortraitCover = image && image.height > image.width;
+const isWideCover = isDrawingsPost || (image && image.width > image.height);
+const isCompactBookCover = isBookPost && !isWideCover;
 ---
 
 <section class="section pt-4 md:pt-16 lg:pt-18">
   <div class="layout-container max-w-[800px]">
     <article class="row justify-center -mx-4">
-      <header class="col-12 md:col-10 post-header">
-        <div class:list={["post-heading-layout", { "post-heading-layout--portrait": isPortraitCover }]}>
+      <header class="col-12 md:col-10 post-header mb-12 md:mb-0">
+        <div class:list={["post-heading-layout", { "post-heading-layout--portrait": isPortraitCover, "post-heading-layout--book": isCompactBookCover }]}>
       {(image || image_attribution) && (
-        <div class={`post-heading-cover mb-6 ${isDrawingsPost ? "flex justify-center" : ""}`}>
+        <div class={`post-heading-cover ${isPortraitCover ? "mb-6" : "mb-4"} ${isWideCover ? "flex justify-center" : ""}`}>
           {
             image && (
               <button
@@ -39,14 +42,14 @@ const isPortraitCover = image && image.height > image.width;
                 src={image}
                 widths={[320, 480, 640, 828, 1080]}
                 quality={80}
-                sizes={`(max-width: 640px) 100vw, 800px`}
+                sizes={isCompactBookCover ? "220px" : "(max-width: 640px) 100vw, 800px"}
                 alt={title}
                 class={
-                  isDrawingsPost
-                    ? "post-cover-image sm:rounded-lg object-scale-down mx-auto post-cover-image--drawings"
+                  isWideCover
+                    ? "post-cover-image sm:rounded-lg object-scale-down mx-auto post-cover-image--wide"
                     : "post-cover-image sm:rounded-lg h-auto w-auto max-w-full object-scale-down block mx-auto"
                 }
-                style={isDrawingsPost ? undefined : {
+                style={isWideCover ? undefined : {
                   "--post-cover-width": `${image.width}px`,
                   "--post-cover-height": `${image.height}px`,
                 }}
@@ -65,10 +68,10 @@ const isPortraitCover = image && image.height > image.width;
         </div>
       )}
 
-      <div class="post-heading-text text-center">
+      <div class="post-heading-text text-center md:text-left">
         <h1 set:html={markdownify(title)} class="text-[1.625rem] md:text-[2rem] mt-0 mb-1 font-semibold dark:text-gray-300" />
-        <p class="pt-1 pb-3 text-[22px] md:text-2xl font-light leading-relaxed">{description}</p>
-        <ul class="pt-1 flex flex-wrap items-center justify-center text-base font-light text-gray-500 dark:text-gray-400">
+        <p class="pt-1 pb-3 text-[22px] md:text-2xl font-light leading-relaxed opacity-80">{description}</p>
+        <ul class="pt-1 flex flex-wrap items-center justify-center md:justify-start text-base font-light text-gray-500 dark:text-gray-400">
           {/*<li class="mx-3">
             {
               allAuthors
@@ -97,7 +100,7 @@ const isPortraitCover = image && image.height > image.width;
                 ))
             }
           </li>*/}
-          <li class="pb-2 mx-2 flex flex-wrap items-center">
+          <li class="pb-2 mr-2 flex flex-wrap items-center">
             <BiCalendar className="mr-2 h-[18px] w-[18px] shrink-0 text-current" aria-hidden="true" />
             {date ? dateFormat(date) : lastModifiedIso ? dateFormat(lastModifiedIso) : ""}
           </li>
@@ -121,26 +124,15 @@ const isPortraitCover = image && image.height > image.width;
             </>
           </li>
         </ul>
-        {tags.length > 0 && (
-          <ul class="mt-4 mb-4 flex flex-wrap items-center justify-center gap-x-3 gap-y-2">
-            {tags.map((tag: string) => (
-              <li class="flex items-center">
-                <a
-                  href={`${import.meta.env.BASE_URL}tags/${slugify(tag)}`}
-                  class="text-sm italic dark:text-gray-400 hover:text-primary"
-                >
-                  <span class="mr-0.5">#</span>{humanize(tag, { capitalizeFirst: false })}
-                </a>
-              </li>
-            ))}
-          </ul>
-        )}
       </div>
         </div>
       </header>
 
       <div class="md:col-10">
         <div class={`content mb-16 text-left ${isDrawingsPost ? "content--drawings" : ""}`}>
+          {isBookPost && !isDrawingsPost && (
+            <span class="post-quote-opening-icon" aria-hidden="true">&ldquo;</span>
+          )}
           <Content />
         </div>
           {/* <Share

@@ -1,71 +1,12 @@
 ---
-import { Image } from "astro:assets";
-import { humanize } from "@lib/utils/textConverter";
-import CategoryGridIcon from "@components/CategoryGridIcon";
-import dateFormat from "@lib/utils/dateFormat";
+import Posts from "@layouts/Posts.astro";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  posts: CollectionEntry<"posts">[];
+}
 
 const { posts } = Astro.props;
 ---
 
-<div class="similar-posts-grid">
-  {
-  posts.map((post: any) => {
-      return (
-        <article class="similar-post-item" data-post-slug={post.id}>
-          {post.data.image && (
-            <a
-              href={`${import.meta.env.BASE_URL}${post.id}`}
-              class="similar-post-card group"
-              aria-label={`Llegir article: ${post.data.title}`}
-            >
-              <div class="similar-post-image-container">
-                <Image
-                  class="similar-post-image"
-                  src={post.data.image}
-                  alt={post.data.title}
-                  widths={[320, 480, 640, 828, 1080]}
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                  quality={80}
-                  fit="contain"
-                  loading="lazy"
-                />
-                <div class="similar-post-overlay">
-                  <span class="similar-post-read-more">Llegir més</span>
-                </div>
-              </div>
-              
-              <div class="similar-post-content">
-                <div class="similar-post-meta">
-                  <div class="similar-post-date">
-                    <span class="similar-post-date-text">{dateFormat(post.data.date)}</span>
-                  </div>
-                  <div class="similar-post-categories">
-                    <CategoryGridIcon className="similar-post-icon" />
-                    <div class="similar-post-category-list">
-                      {post.data.categories.map((category: string, i: number) => (
-                        <span class="similar-post-category">
-                          {humanize(category)}{i !== post.data.categories.length - 1 && ","}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-                
-                <h3 class="similar-post-title">
-                  {post.data.title}
-                </h3>
-                
-                {post.data.description && (
-                  <p class="similar-post-excerpt">
-                    {post.data.description}
-                  </p>
-                )}
-                
-              </div>
-            </a>
-          )}
-        </article>
-      );
-    })
-  }
-</div>
+<Posts posts={posts} />

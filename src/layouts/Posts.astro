@@ -1,118 +1,57 @@
 ---
 import { Image } from "astro:assets";
-import CategoryGridIcon from "@components/CategoryGridIcon";
-import config from "@config/config.json";
-import { humanize } from "@lib/utils/textConverter";
-
-const { summary_length } = config.settings;
+import type { CollectionEntry } from "astro:content";
 
 interface Props {
   className?: string;
-  posts: any;
-  fluid?: boolean;
-  /** "gallery" renders just the image, no title/description/categories.
-   *  "list" renders a text list of links with a thumbnail and description. */
-  variant?: "default" | "gallery" | "list";
+  posts: CollectionEntry<"posts">[];
+  initialPosts?: CollectionEntry<"posts">[];
 }
 
-const { className, posts, fluid, variant = "default" } = Astro.props;
+const { className, posts, initialPosts } = Astro.props;
+const initialIds = initialPosts ? new Set(initialPosts.map(post => post.id)) : null;
 ---
 
-{variant === "list" ? (
-  <ul class={`simple-post-list mt-6 ${className || ""}`}>
-    {
-      posts.map((post: any) => (
-        <li class="simple-post-item">
-          <a href={`${import.meta.env.BASE_URL}${post.id}`} class="simple-post-link">
-            <div class="simple-post-image-container">
-              {post.data.image ? (
-                <Image
-                  class="simple-post-image"
-                  src={post.data.image}
-                  alt={post.data.title}
-                  widths={[80, 130]}
-                  sizes="80px 130px"
-                  quality={80}
-                  loading="lazy"
-                />
-              ) : (
-                <div class="simple-post-image-placeholder" aria-hidden="true">
-                  {post.data.title?.slice(0, 1)?.toUpperCase() ?? "?"}
-                </div>
-              )}
-            </div>
-            <div class="simple-post-text">
-              <span class="simple-post-title">{post.data.title}</span>
-              {post.data.description && (
-                <p class="simple-post-description">{post.data.description}</p>
-              )}
-            </div>
-          </a>
-        </li>
-      ))
-    }
-  </ul>
-) : (
-<div class={`masonry-grid mt-6 ${variant === "default" ? "masonry-grid--compact" : ""} ${variant === "gallery" ? "masonry-grid--gallery" : ""} ${className || ""}`}>
+<p class="post-search-status" role="status" data-post-search-status hidden></p>
+<div class={`post-cover-grid mt-6 ${className || ""}`}>
   {
-    posts.map((post: any, i: number) => (
-      <article class="masonry-item" data-post-slug={post.id}>
+    posts.map((post) => (
+      <article
+        data-post-slug={post.id}
+        data-post-year={post.data.date?.getFullYear()}
+        data-post-lang={post.data.lang ?? ""}
+        data-initial-hidden={initialIds && !initialIds.has(post.id) ? "true" : undefined}
+        hidden={initialIds !== null && !initialIds.has(post.id)}
+      >
         <a
           href={`${import.meta.env.BASE_URL}${post.id}`}
-          class="masonry-card group"
+          class="post-cover-card"
           aria-label={`Llegir article: ${post.data.title}`}
         >
-          <div class="masonry-image-container">
-            {post.data.image ? (
-              <Image
-                class="masonry-image"
-                src={post.data.image}
-                alt={post.data.title}
-                widths={[320, 480, 640, 828, 1080]}
-                sizes="(max-width: 539px) 100vw, (max-width: 767px) 50vw, (max-width: 1023px) 33vw, 25vw"
-                quality={80}
-                loading="lazy"
-              />
-            ) : (
-              <div class="masonry-card-placeholder" aria-hidden="true">
-                {post.data.title?.slice(0, 1)?.toUpperCase() ?? "?"}
-              </div>
-            )}
-          </div>
-
-          {variant === "default" && (
-            <div class="masonry-content">
-              {post.data.categories?.length > 0 && (
-                <div class="masonry-categories">
-                  <CategoryGridIcon className="search-result-icon inline mr-1 h-4 w-4" />
-                  <div class="masonry-category-list">
-                    {post.data.categories.map((category: string, i: number) => (
-                      <span class="masonry-category">
-                        {humanize(category)}{i !== post.data.categories.length - 1 && ","}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              )}
-              <h3 class="masonry-title">{post.data.title}</h3>
-
-              {
-                (post.data.description || post.body) && (
-                  <p class="masonry-excerpt">
-                    {post.data.description
-                      ? post.data.description
-                      : post.body?.slice(
-                          0,
-                          Number(i < 2 && fluid != false ? summary_length * 2 : summary_length)
-                        ) + "..."}
-                  </p>
-                )
-              }
+          {post.data.image ? (
+            <Image
+              class="post-cover-image"
+              src={post.data.image}
+              alt={post.data.title}
+              widths={[180, 320, 480, 640]}
+              sizes="(max-width: 639px) 50vw, (max-width: 899px) 33vw, (max-width: 1099px) 25vw, (max-width: 1279px) 20vw, 184px"
+              quality={80}
+              loading="lazy"
+            />
+          ) : (
+            <div class="post-cover-placeholder" aria-hidden="true">
+              {post.data.title.slice(0, 1).toUpperCase()}
             </div>
           )}
+          <div class="post-cover-caption">
+            <h3 class="post-cover-title">{post.data.title}</h3>
+            {post.data.description && (
+              <p class="post-cover-description">{post.data.description}</p>
+            )}
+          </div>
         </a>
       </article>
     ))
   }
 </div>
-)}
+

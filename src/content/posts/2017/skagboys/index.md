@@ -2,7 +2,7 @@
 title: "Skagboys"
 description: "Precuela de Trainspotting, de Irvine Welsh."
 authors: ["Dr. Fenilalanino"]
-image: ./cover.webp
+image: ./cover.jpeg
 categories: ["literatura"]
 tags: ["humor", "societat"]
 draft: false

@@ -2,11 +2,7 @@
 title: "The unlikely pilgrimage of Harold Fry"
 description: "Rachel Joyce"
 authors: [ "Dr. Fenilalanino" ]
-image: ./jad-limcaco-fRggLY1DQTM-unsplash.jpg
-image_attribution:
-  author: Jad Limcaco
-  site: Unsplash
-  url: https://unsplash.com/photos/silhouette-of-person-walking-under-white-clouds-fRggLY1DQTM
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: []
 lang: en

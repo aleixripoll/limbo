@@ -2,11 +2,7 @@
 title: "Plataforma"
 description: "Michel Houellebecq"
 authors: [ "Dr. Fenilalanino" ]
-image: ./alexander-krivitskiy-zhG_w269I7I-unsplash.jpg
-image_attribution:
-  author: Alexander Krivitskiy
-  site: Unsplash
-  url: https://unsplash.com/photos/grayscale-photo-of-woman-zhG_w269I7I
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: [ "societat" ]
 draft: false

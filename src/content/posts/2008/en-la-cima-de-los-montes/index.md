@@ -2,11 +2,7 @@
 title: "Más allá del bien y del mal"
 description: "Friedrich Nietzsche"
 authors: [ "Dr. Fenilalanino" ]
-image: ./david-marcu-78A265wPiO4-unsplash.jpg
-image_attribution:
-  author: David Marcu
-  site: Unsplash
-  url: https://unsplash.com/photos/landscape-photography-of-mountain-hit-by-sun-rays-78A265wPiO4
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: ["filosofia"]
 draft: false

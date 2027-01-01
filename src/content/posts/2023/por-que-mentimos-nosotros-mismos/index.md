@@ -2,10 +2,7 @@
 title: "Por qué mentimos, en especial a nosotros mismos"
 description: "Dan Ariely"
 authors: [ "Dra. Valina" ]
-image: ./pexels-markus-spiske-1679618.jpg
-image_attribution:
-  author: Markus Spiske
-  url: https://www.pexels.com/photo/one-black-chess-piece-separated-from-red-pawn-chess-pieces-1679618/
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: ["psicologia"]
 draft: false

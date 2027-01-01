@@ -2,10 +2,7 @@
 title: "Fundamentos de Psicobiología"
 description: "A vegades llegeixo llibres de l'UNED."
 authors: [ "Dra. Valina" ]
-image: ./pexels-tetyana-kovyrina-2422777.jpg
-image_attribution:
-  author: Tetyana Kovyrina
-  url: https://www.pexels.com/ca-es/foto/naturalesa-natura-animal-ulls-2422777/
+image: ./cover.jpeg
 categories: [ "literatura" ]
 tags: [ "neurociència", "psicologia" ]
 draft: false

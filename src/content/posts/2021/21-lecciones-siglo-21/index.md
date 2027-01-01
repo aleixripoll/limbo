@@ -2,10 +2,7 @@
 title: "21 lecciones para el siglo XXI"
 description: "Tercera parte de Sapiens, de Yuval Noah Harari."
 authors: ["Dra. Valina"]
-image: ./pexels-nastyasensei-335393.jpg
-image_attribution:
-    author: NastyaSensei
-    url: https://www.pexels.com/ca-es/foto/terra-univers-viatjar-negoci-335393/
+image: ./cover.jpg
 categories: ["literatura"]
 tags: ["historia", "filosofia"]
 draft: false

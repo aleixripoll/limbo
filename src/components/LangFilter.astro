@@ -1,6 +1,4 @@
 ---
-import { IoLanguageOutline } from "react-icons/io5/index.js";
-
 interface Props {
   baseUrl: string;
   langs: string[];
@@ -19,32 +17,38 @@ const LANG_LABELS: Record<string, string> = {
   en: "English",
 };
 ---
-<div class:list={["lang-filter mb-4 flex flex-wrap items-center gap-2", disabled && "opacity-50"]}>
-  <span class="inline-flex shrink-0 items-center text-(--color-muted) mr-1" title="Idioma" aria-hidden="true">
-    <IoLanguageOutline className="h-[18px] w-[18px]" />
-  </span>
+<label class:list={["post-filter-control", disabled && "opacity-50"]}>
+  <span>Idioma</span>
   <div class="filter-select-wrap">
     <select
       class:list={["filter-select", disabled && "cursor-not-allowed"]}
       aria-label="Filter by language"
+      data-filter-active={currentLang !== null}
       data-lang-filter
       disabled={disabled}
     >
-      <option value={allHref ?? baseUrl} {...(currentLang === null && { selected: true })}>Tots</option>
+      <option value={allHref ?? baseUrl} data-filter-value="" {...(currentLang === null && { selected: true })}>Tots</option>
       {langs.map((l) => (
-        <option value={`${baseUrl}lang/${l}/`} {...(currentLang === l && { selected: true })}>
+        <option value={`${baseUrl}lang/${l}/`} data-filter-value={l} {...(currentLang === l && { selected: true })}>
           {LANG_LABELS[l] ?? l}
         </option>
       ))}
     </select>
   </div>
-</div>
+</label>
 <script>
   // Delegated listener: survives astro view transitions (scripts run once; DOM is swapped).
   document.addEventListener("change", (e) => {
     const target = e.target;
     if (!(target instanceof HTMLSelectElement)) return;
     if (!target.matches("[data-lang-filter]")) return;
-    if (target.value) window.location.href = target.value;
+    if (target.value) {
+      const url = new URL(target.value, window.location.href);
+      const query = new URLSearchParams(window.location.search).get("q");
+      if (query) url.searchParams.set("q", query);
+      const year = document.querySelector<HTMLSelectElement>("[data-year-filter]")?.selectedOptions[0]?.dataset.filterValue;
+      if (year) url.searchParams.set("year", year);
+      window.location.href = url.href;
+    }
   });
 </script>

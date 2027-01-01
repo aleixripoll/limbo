@@ -2,7 +2,7 @@
 title: "Burn"
 description: "Herman Pontzer"
 authors: [ "Dr. Fenilalanino" ]
-image: "./cover.jpg"
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: ["nutrició", "metabolisme"]
 lang: en

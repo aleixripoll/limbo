@@ -2,11 +2,7 @@
 title: "Thinking, fast and slow"
 description: "Daniel Kahneman"
 authors: ["Dr. Fenilalanino"]
-image: ./hal-gatewood-OgvqXGL7XO4-unsplash.jpg
-image_attribution:
-  author: Hal Gatewood
-  site: Unsplash
-  url: https://unsplash.com/photos/purple-and-pink-plasma-ball-OgvqXGL7XO4
+image: ./cover.jpg
 categories: ["literatura"]
 tags: ["neurociència", "psicologia"]
 lang: en

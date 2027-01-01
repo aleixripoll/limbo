@@ -2,10 +2,7 @@
 title: "Homo Deus: A Brief History of Tomorrow"
 description: "Segunda parte de Sapiens, de Yuval Noah Harari."
 authors: ["Dra. Valina"]
-image: ./pexels-thisisengineering-3913025.jpg
-image_attribution:
-    author: ThisIsEngineering
-    url: https://www.pexels.com/ca-es/foto/mans-ma-tecnologia-ciencia-3913025/
+image: ./cover.jpg
 categories: ["literatura"]
 tags: ["historia", "filosofia"]
 lang: en

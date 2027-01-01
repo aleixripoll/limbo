@@ -2,7 +2,7 @@
 title: "La broma"
 description: "Milan Kundera"
 authors: [ "Dr. Fenilalanino" ]
-image: ./cover.webp
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: [ "filosofia", "societat" ]
 draft: false

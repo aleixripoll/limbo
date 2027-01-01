@@ -2,11 +2,7 @@
 title: "Ampliación del campo de batalla"
 description: "Michel Houellebecq"
 authors: [ "Dr. Fenilalanino" ]
-image: ./nasa-Q1p7bh3SHj8-unsplash.jpg
-image_attribution:
-  author: NASA
-  site: Unsplash
-  url: https://unsplash.com/photos/photo-of-outer-space-Q1p7bh3SHj8
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: [ "societat" ]
 draft: false

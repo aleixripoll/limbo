@@ -2,7 +2,7 @@
 title: "El principio de Dilbert"
 description: "Scott Adams"
 authors: [ "Dr. Fenilalanino" ]
-image: ./cover.webp
+image: ./cover.jpeg
 categories: [ "literatura" ]
 tags: [ "còmic", "humor" ]
 draft: false

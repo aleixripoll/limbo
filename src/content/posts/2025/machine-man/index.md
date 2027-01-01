@@ -2,7 +2,7 @@
 title: "Machine Man"
 description: "Max Barry"
 authors: ["Dr. Fenilalanino"]
-image: ./cover.jpg
+image: ./cover.jpeg
 categories: ["literatura"]
 tags: []
 lang: en

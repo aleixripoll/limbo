@@ -2,10 +2,7 @@
 title: "Así habló Zaratustra"
 description: "Friedrich Nietzsche"
 authors: [ "Dr. Fenilalanino" ]
-image: ./pexels-mayu-6348820.jpg
-image_attribution:
-  author: Mayu
-  url: https://www.pexels.com/ca-es/foto/alba-cel-ennuvolat-silueta-6348820/
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: ["filosofia"]
 draft: false

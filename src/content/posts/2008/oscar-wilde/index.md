@@ -3,7 +3,7 @@ title: "Citas de Oscar Wilde"
 description: "1854 - 1900"
 authors: ["Dr. Fenilalanino"]
 image: ./cover.webp
-categories: ["literatura"]
+categories: ["Cites"]
 tags: ["frases"]
 draft: false
 date: 2008-06-05T10:47

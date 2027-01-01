@@ -23,7 +23,7 @@ jobs:
       - name: Install, build, and upload your site
         uses: withastro/action@v6
         with:
-          node-version: "24"
+          node-version: "26"
           cache: "false"
           build-cmd: npm run build -- --force
           # path: . # optional: Astro project root if not repo root

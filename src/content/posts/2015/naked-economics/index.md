@@ -2,10 +2,7 @@
 title: "Naked economics"
 description: "Charles Wheelan"
 authors: ["Dr. Fenilalanino"]
-image: ./pexels-pixabay-534216.jpg
-image_attribution:
-    author: Pixabay
-    url: https://www.pexels.com/ca-es/foto/534216/
+image: ./cover.jpg
 categories: ["literatura"]
 tags: ["economia"]
 draft: false

@@ -1,7 +1,7 @@
 ---
 import { Image } from "astro:assets";
 import config from "@config/config.json";
-import { BiPlanet } from "react-icons/bi/index.js";
+import { BiPlanet } from "react-icons/bi";
 
 const { src } = Astro.props;
 const {
@@ -29,7 +29,7 @@ const {
   >
     <BiPlanet size={22} />
   </span>
-  <span class="flex items-center text-dark transition-colors duration-200 group-hover:text-primary dark:text-stone-200">
+  <span class="flex items-center text-gray-500 transition-colors duration-200 group-hover:text-primary dark:text-gray-400">
     {
       src || logo ? (
         <Image

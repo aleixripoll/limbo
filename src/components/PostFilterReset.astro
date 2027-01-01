@@ -1,0 +1,13 @@
+---
+import { BiReset } from "react-icons/bi";
+
+interface Props {
+  href?: string;
+}
+
+const { href = `${import.meta.env.BASE_URL}posts` } = Astro.props;
+---
+
+<a href={href} class="post-filter-reset" aria-label="Netejar els filtres" title="Netejar els filtres">
+  <BiReset aria-hidden="true" />
+</a>

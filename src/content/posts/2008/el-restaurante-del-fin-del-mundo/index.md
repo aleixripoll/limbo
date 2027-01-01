@@ -2,10 +2,7 @@
 title: "El restaurante del fin del mundo"
 description: "Segunda parte de la Guía del autoestopista galáctico, de Douglas Adams."
 authors: ["Dr. Fenilalanino"]
-image: ./pexels-pavel-danilyuk-8439176.jpg
-image_attribution:
-  author: Pavel Danilyuk
-  url: https://www.pexels.com/ca-es/foto/tecnologia-vi-sostenint-recerca-8439176/
+image: ./cover.jpeg
 categories: ["literatura"]
 tags: ["humor", "ciència ficció"]
 draft: false

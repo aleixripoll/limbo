@@ -2,10 +2,7 @@
 title: "El manantial"
 description: "Ayn Rand"
 authors: [ "Dr. Fenilalanino" ]
-image: ./pexels-scott-webb-136413.jpg
-image_attribution:
-  author: Scott Webb
-  url: https://www.pexels.com/ca-es/foto/136413/
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: [ "societat", "filosofia" ]
 draft: false

@@ -2,7 +2,7 @@
 title: "La pell freda"
 description: "Albert Sánchez Piñol"
 authors: [ "Dr. Fenilalanino" ]
-image: ./cover.webp
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: []
 lang: ca

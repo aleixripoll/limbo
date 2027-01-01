@@ -1,8 +1,7 @@
 ---
 import Logo from "@components/Logo.astro";
 import menu from "@config/menu.json";
-import { IoSearchOutline } from "react-icons/io5/index.js";
-import { BiUser, BiCategoryAlt, BiPurchaseTag } from "react-icons/bi/index.js";
+import { BiUser, BiCategoryAlt } from "react-icons/bi";
 import ThemeToggle from "./ThemeToggle.astro";
 import { getTaxonomy } from "@lib/taxonomyParser.astro";
 import { humanize } from "@lib/utils/textConverter";
@@ -40,7 +39,6 @@ main = main.map((item) => {
 const menuIcons: Record<string, any> = {
   Autors: BiUser,
   Categories: BiCategoryAlt,
-  Tags: BiPurchaseTag,
 };
 
 const basePath = import.meta.env.BASE_URL.replace(/\/$/, "");
@@ -57,77 +55,41 @@ function isActivePath(rel: string): boolean {
 ---
 
 <header
-  class="header relative z-40 mb-4 pt-1"
+  class="header sticky top-0 z-40 mb-4 bg-gray-50 pt-1 dark:bg-[#1b2434]"
 >
   <nav
     class="navbar layout-container layout-container--header border-0 pb-1 dark:bg-transparent"
     aria-label="Principal"
   >
-    <input id="nav-toggle" type="checkbox" class="hidden" autocomplete="off" />
-    <label
-      for="nav-toggle"
-      class="nav-scrim"
-      aria-hidden="true"
-      tabindex="-1"
-    ></label>
-
     <div class="order-0 relative z-12 flex min-w-0 shrink items-center">
       <Logo />
     </div>
 
-    <label
-      id="burger-button"
-      for="nav-toggle"
-      class="order-2 relative z-12 flex cursor-pointer items-center rounded-lg p-2.5 transition hover:bg-black/5 dark:hover:bg-white/10 md:order-1 md:hidden"
-      aria-label="Obrir o tancar el menú"
-      aria-controls="nav-menu"
-      aria-expanded="false"
-    >
-      <div class="burger-icon">
-        <span class="burger-bar bar-1"></span>
-        <span class="burger-bar bar-2"></span>
-        <span class="burger-bar bar-3"></span>
-      </div>
-    </label>
-
     <ul
       id="nav-menu"
-      class="navbar-nav relative z-11 order-3 w-full gap-0.5 lowercase justify-start md:order-1 md:flex md:w-auto md:items-center md:gap-1"
+      class="navbar-nav relative z-11 order-1 ml-auto flex w-auto items-center gap-0.5 lowercase md:ml-0 md:gap-1"
     >
       {
         main.map((item) => (
           <>
             {item.hasChildren ? (
-              <li class="nav-item nav-dropdown w-full md:w-auto">
-                <details class="group nav-mobile-accordion md:hidden">
-                  <summary class="nav-link flex cursor-pointer list-none items-center justify-start gap-1.5 rounded-lg py-3.5 [&::-webkit-details-marker]:hidden">
-                    <span class="inline-flex items-center gap-1.5">
+              <li class="nav-item nav-dropdown">
+                <details class="nav-mobile-categories relative md:hidden">
+                  <summary class="nav-mobile-action list-none [&::-webkit-details-marker]:hidden" aria-label={item.name} title={item.name} aria-controls="mobile-categories">
                       {(() => {
                         const Icon = menuIcons[item.name];
                         return Icon ? (
-                          <Icon className="h-5 w-5 shrink-0 text-current opacity-80" />
+                          <Icon className="h-5 w-5 shrink-0 text-current opacity-80" aria-hidden="true" />
                         ) : null;
                       })()}
-                      {item.name}
-                      <svg
-                        class="nav-chevron h-4 w-4 shrink-0 opacity-70 transition-transform duration-200 group-open:rotate-180 md:h-5 md:w-5"
-                        viewBox="0 0 20 20"
-                        aria-hidden="true"
-                      >
-                        <path
-                          fill="currentColor"
-                          d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"
-                        />
-                      </svg>
-                    </span>
                   </summary>
-                  <ul class="nav-dropdown-list nav-dropdown-list--mobile mt-1 space-y-0.5 py-1 pl-4">
+                  <ul id="mobile-categories" class="nav-dropdown-list nav-mobile-categories-list">
                     {item.children?.map((child) => (
                       <li class="nav-dropdown-item">
                         <a
                           href={`${import.meta.env.BASE_URL}${child.url}`}
                           class:list={[
-                            "nav-dropdown-link rounded-md px-2 py-2",
+                            "nav-dropdown-link min-h-11",
                             isActivePath(child.url) && "nav-link--active",
                           ]}
                           aria-current={isActivePath(child.url) ? "page" : undefined}
@@ -177,22 +139,24 @@ function isActivePath(rel: string): boolean {
                 </div>
               </li>
             ) : (
-              <li class="nav-item w-full md:w-auto">
+              <li class="nav-item">
                 <a
                   href={`${import.meta.env.BASE_URL}${item.url}`}
                   class:list={[
-                    "nav-link",
+                    "nav-link nav-mobile-link",
                     isActivePath(item.url) && "nav-link--active",
                   ]}
+                  aria-label={item.name}
+                  title={item.name}
                   aria-current={isActivePath(item.url) ? "page" : undefined}
                 >
                   {(() => {
                     const Icon = menuIcons[item.name];
                     return Icon ? (
-                      <Icon className="h-5 w-5 shrink-0 text-current opacity-80" />
+                      <Icon className="h-5 w-5 shrink-0 text-current opacity-80" aria-hidden="true" />
                     ) : null;
                   })()}
-                  {item.name}
+                  <span class="hidden md:inline">{item.name}</span>
                 </a>
               </li>
             )}
@@ -202,17 +166,9 @@ function isActivePath(rel: string): boolean {
     </ul>
 
     <div
-      class="relative z-12 order-1 ml-auto flex shrink-0 items-center gap-1 sm:gap-2 md:order-2 md:ml-0"
+      class="relative z-12 order-2 ml-0.5 flex shrink-0 items-center gap-1 sm:gap-2 md:ml-0"
     >
       <ThemeToggle />
-      <a
-        class="inline-flex cursor-pointer items-center justify-center rounded-lg p-2.5 text-xl text-dark transition hover:bg-black/5 hover:text-primary dark:text-light dark:hover:bg-white/10 md:p-2"
-        href={`${import.meta.env.BASE_URL}search`}
-        title="Cercar"
-        aria-label="Cercar"
-      >
-        <IoSearchOutline />
-      </a>
     </div>
   </nav>
 </header>
@@ -238,42 +194,35 @@ function isActivePath(rel: string): boolean {
 
 <script>
   function setupNav() {
-    const input = document.getElementById("nav-toggle") as HTMLInputElement | null;
-    const burger = document.getElementById("burger-button");
-    const menu = document.getElementById("nav-menu");
-    if (!input || !burger) return;
-
-    const mq = window.matchMedia("(max-width: 767px)");
-
-    const syncExpanded = () => {
-      burger.setAttribute("aria-expanded", String(input.checked));
+    const dropdown = document.querySelector<HTMLDetailsElement>(".nav-mobile-categories");
+    if (!dropdown) return;
+    const mq = window.matchMedia("(min-width: 768px)");
+    const close = () => {
+      dropdown.open = false;
     };
-
-    const closeIfMobile = () => {
-      if (mq.matches) input.checked = false;
-      syncExpanded();
+    const onOutside = (e: PointerEvent) => {
+      if (e.target instanceof Node && !dropdown.contains(e.target)) close();
     };
-
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape" && input.checked) {
-        input.checked = false;
-        syncExpanded();
-        burger.focus();
+      if (e.key === "Escape" && dropdown.open) {
+        close();
+        dropdown.querySelector("summary")?.focus();
       }
     };
-
-    input.addEventListener("change", syncExpanded);
+    const onResize = () => {
+      if (mq.matches) close();
+    };
+    document.addEventListener("pointerdown", onOutside);
     document.addEventListener("keydown", onKey);
-
-    const anchors = menu?.querySelectorAll("a") ?? [];
-    anchors.forEach((a) => a.addEventListener("click", closeIfMobile));
-
-    syncExpanded();
+    mq.addEventListener("change", onResize);
+    const anchors = dropdown.querySelectorAll("a");
+    anchors.forEach((a) => a.addEventListener("click", close));
 
     return () => {
-      input.removeEventListener("change", syncExpanded);
+      document.removeEventListener("pointerdown", onOutside);
       document.removeEventListener("keydown", onKey);
-      anchors.forEach((a) => a.removeEventListener("click", closeIfMobile));
+      mq.removeEventListener("change", onResize);
+      anchors.forEach((a) => a.removeEventListener("click", close));
     };
   }
 

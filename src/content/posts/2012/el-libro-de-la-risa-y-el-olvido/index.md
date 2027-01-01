@@ -2,7 +2,7 @@
 title: "El libro de la risa y el olvido"
 description: "Milan Kundera"
 authors: [ "Dr. Fenilalanino" ]
-image: ./cover.webp
+image: ./cover.jpg
 categories: [ "literatura" ]
 tags: [ "filosofia", "societat" ]
 draft: false

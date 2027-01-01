@@ -5,6 +5,8 @@ import Pagination from "@components/Pagination.astro";
 import Posts from "@layouts/Posts.astro";
 import { getSinglePage } from "@lib/contentParser.astro";
 import { sortByDate } from "@lib/utils/sortFunctions";
+import PostSearch from "@components/PostSearch.astro";
+import PostFilterReset from "@components/PostFilterReset.astro";
 
 export async function getStaticPaths() {
   const posts = await getSinglePage("posts");
@@ -33,8 +35,9 @@ const currentPosts = sortedPosts.slice(indexOfFirstPost, indexOfLastPost);
 
 <Base title="Tots els articles">
   <section class="section">
-    <div class="layout-container">
-      <Posts className="mb-8 md:mb-16" posts={currentPosts} />
+    <div class="layout-container" data-post-listing>
+      <div class="post-filter-bar"><PostSearch /><PostFilterReset /></div>
+      <Posts className="mb-8 md:mb-16" posts={sortedPosts} initialPosts={currentPosts} />
       <Pagination section="posts" totalPages={totalPages} currentPage={currentPage} />
     </div>
   </section>

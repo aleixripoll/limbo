@@ -2,7 +2,7 @@
 title: "Trainspotting"
 description: "Irvine Welsh"
 authors: [ "Dr. Fenilalanino" ]
-image: ./cover.webp
+image: ./cover.jpeg
 categories: [ "literatura", "cine" ]
 tags: [ "societat" ]
 draft: false
