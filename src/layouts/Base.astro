@@ -32,6 +32,8 @@ export interface Props {
 const { title, meta_title, description, image, noindex, canonical } =
   Astro.props;
 
+const siteUrl = Astro.site?.origin ?? config.site.base_url;
+
 const themeColors = theme.colors.default.theme_color;
 function hexToRgbChannels(hex: string) {
   const n = hex.replace(/^#/, "").trim();
@@ -166,7 +168,7 @@ const primaryVarsCss = `:root{--color-primary-rgb:${primaryRgbLight}}html.dark{-
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content={`${config.site.base_url}/${Astro.url.pathname.replace("/", "")}`}
+      content={`${siteUrl}/${Astro.url.pathname.replace("/", "")}`}
     />
 
     <!-- twitter-title -->
@@ -188,7 +190,7 @@ const primaryVarsCss = `:root{--color-primary-rgb:${primaryRgbLight}}html.dark{-
     <!-- og-image -->
     <meta
       property="og:image"
-      content={`${config.site.base_url}${
+      content={`${siteUrl}${
         image ? image : config.metadata.meta_image
       }`}
     />
@@ -196,7 +198,7 @@ const primaryVarsCss = `:root{--color-primary-rgb:${primaryRgbLight}}html.dark{-
     <!-- twitter-image -->
     <meta
       name="twitter:image"
-      content={`${config.site.base_url}${
+      content={`${siteUrl}${
         image ? image : config.metadata.meta_image
       }`}
     />

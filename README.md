@@ -1,6 +1,7 @@
 # Limbo
 
-Personal blog built with [Astro](https://astro.build/), deployed to GitHub Pages at [aleixripoll.github.io/limbo](https://aleixripoll.github.io/limbo/).
+Personal blog built with [Astro](https://astro.build/). This branch targets Vercel;
+`main` continues deploying to [GitHub Pages](https://aleixripoll.github.io/limbo/).
 
 ## Stack
 
@@ -36,7 +37,9 @@ Obsolete synthetic-default-import configuration is omitted.
 | [`src/config/menu.json`](src/config/menu.json) | Header and footer navigation |
 | [`src/config/social.json`](src/config/social.json) | Social links for the footer |
 
-`astro.config.mjs` reads `base_url` and `base_path` from `config.json` for `site` and `base`. Change those when moving hosts or switching between root and subdirectory deploys.
+`astro.config.mjs` uses Vercel's production domain for `site`, falling back to the
+deployment domain or `config.json`'s local development URL. `base_path` is `/` on
+this branch.
 
 ## Content
 
@@ -50,7 +53,13 @@ Markdown uses **remark-toc** with heading `Taula de continguts` (see `astro.conf
 
 ## Deployment
 
-- **GitHub Pages**: `base_path` in `config.json` must match the repository path (e.g. `/limbo/`).
+- **Vercel**: Import the repository and set the Production Branch to `vercel`.
+  Keep access to System Environment Variables enabled and use Node.js 26.
+  [`vercel.json`](vercel.json) selects Astro, runs `npm run build` (including type
+  checking), and publishes `dist/`. This is a static site; no adapter is required.
+  Sitemap and social metadata use `VERCEL_PROJECT_PRODUCTION_URL`, or `VERCEL_URL`
+  if the production domain is unavailable. Local builds use `http://localhost:4321`.
+- **GitHub Pages**: Use `main`, which retains the `/limbo/` base path and existing workflow.
 - **Netlify**: [`netlify.toml`](netlify.toml) publishes `dist/`. If you use npm and `package-lock.json`, set the build command to `npm run build` in the Netlify UI (or align `netlify.toml`) so it matches your package manager.
 
 ## License

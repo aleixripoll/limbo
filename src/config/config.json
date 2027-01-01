@@ -1,8 +1,8 @@
 {
   "site": {
     "title": "Limbo",
-    "base_url": "https://aleixripoll.github.io",
-    "base_path": "/limbo/",
+    "base_url": "http://localhost:4321",
+    "base_path": "/",
     "favicon": "images/favicon.svg",
     "logo": "",
     "logo_width": "160",
@@ -17,7 +17,7 @@
 
   "metadata": {
     "meta_author": "Aleix Ripoll",
-    "meta_image": "/limbo/images/logo.png",
+    "meta_image": "/images/logo.png",
     "meta_description": "Blog personal de coses que llegeixo, veig i faig."
   },
 
