@@ -4,7 +4,7 @@ description: "Quan estàs avorrit fas qualsevol cosa, com viatjar a altres plane
 authors: ["Dra. Valina", "Natilla"]
 date: 2023-10-07
 categories: [ Dibuixos ]
-image: ./cover.png
+image: ./cover.jpg
 tags: []
 lang: ca
 ---
@@ -27,3 +27,9 @@ Quan viatges a altres planetes a vegades no queda clar què està passant. A veg
 Si no els pots vèncer, ni exterminar, ni unir-te a ells, et poses cascos i dia passa.
 
 ![Clint 103 - Acceptació](clint-3.webp "Clint 103: We'll be fine")
+
+### Clint 104: Frustració
+
+A vegades els cascos no son suficients.
+
+![Clint 104 - Frustració](clint-4.webp "Clint 104: Take a deep breath")
