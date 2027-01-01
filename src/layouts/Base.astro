@@ -1,4 +1,5 @@
 ---
+import TwSizeIndicator from "@components/TwSizeIndicator.astro";
 import config from "@config/config.json";
 import theme from "@config/theme.json";
 import { plainify } from "@lib/utils/textConverter";
@@ -204,6 +205,7 @@ const primaryVarsCss = `:root{--color-primary-rgb:${primaryRgbLight}}html.dark{-
     <ClientRouter />
   </head>
   <body>
+    <TwSizeIndicator />
     <Header />
     <main id="main-content" class="min-h-[60vh] mt-0 md:mt-4">
       <slot />
