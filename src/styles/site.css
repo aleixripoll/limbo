@@ -1247,17 +1247,15 @@
     }
   }
   .navbar-nav {
-    @apply text-left;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-    font-weight: 500;
+    @apply font-primary text-left;
+    font-weight: 400;
   }
   .nav-item {
     @apply mx-0 md:mx-1;
   }
   .nav-link {
-    @apply flex items-center justify-start gap-2 rounded-lg px-3 py-2.5 text-sm text-text transition dark:text-light md:px-4 md:py-2.5;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-    font-weight: 500;
+    @apply flex items-center justify-start gap-2 rounded-lg px-3 py-2.5 font-primary text-base text-text transition dark:text-light md:px-4 md:py-2.5;
+    font-weight: 400;
     -webkit-tap-highlight-color: transparent;
   }
   .nav-link:active {
@@ -1275,8 +1273,7 @@
     }
   }
   .nav-dropdown-list {
-    @apply z-10 rounded-lg transition;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    @apply z-10 rounded-lg font-primary transition;
     font-weight: 400;
   }
   .nav-dropdown-list--desktop {
@@ -1286,9 +1283,8 @@
     @apply mb-0 md:mb-1;
   }
   .nav-dropdown-link {
-    @apply block min-w-35 rounded-md py-2 px-3 text-sm transition md:min-w-37.5 md:py-1.5 text-left;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-    font-weight: 500;
+    @apply block min-w-35 rounded-md py-2 px-3 font-primary text-base transition md:min-w-37.5 md:py-1.5 text-left;
+    font-weight: 400;
   }
   .nav-dropdown-link.nav-link--active {
     @apply font-medium text-primary;
