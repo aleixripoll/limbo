@@ -1107,12 +1107,158 @@
   .post-filter-control--year .filter-select {
     width: 164px;
   }
-  @media (width < 640px) {
-    .post-filter-search {
-      flex-basis: 100%;
+  .post-filter-trigger {
+    display: none;
+  }
+  .post-filter-trigger,
+  .post-filter-close,
+  .post-filter-apply {
+    @apply border border-gray-300 bg-white text-dark dark:border-white/15 dark:bg-[#141d2b] dark:text-stone-200;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    cursor: pointer;
+  }
+  .post-filter-trigger svg,
+  .post-filter-close svg {
+    width: 20px;
+    height: 20px;
+  }
+  .post-filter-count {
+    @apply bg-primary/10 text-primary;
+    display: grid;
+    place-items: center;
+    min-width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    font-size: 0.75rem;
+  }
+  .post-filter-count[hidden] {
+    display: none;
+  }
+  .post-filter-sheet {
+    @apply bg-white text-dark dark:bg-[#141d2b] dark:text-stone-200;
+    position: fixed;
+    inset: 0 0 0 auto;
+    width: min(300px, 80vw);
+    height: 100dvh;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    transform: translateX(100%);
+    transition: transform 220ms ease-out, overlay 220ms allow-discrete, display 220ms allow-discrete;
+  }
+  .post-filter-sheet[open] {
+    transform: translateX(0);
+  }
+  .post-filter-sheet::backdrop {
+    background: rgb(0 0 0 / 55%);
+    opacity: 0;
+    transition: opacity 220ms ease-out, overlay 220ms allow-discrete, display 220ms allow-discrete;
+  }
+  .post-filter-sheet[open]::backdrop {
+    opacity: 1;
+  }
+  @starting-style {
+    .post-filter-sheet[open] {
+      transform: translateX(100%);
     }
-    .post-filter-control--year .filter-select {
-      width: 120px;
+    .post-filter-sheet[open]::backdrop {
+      opacity: 0;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .post-filter-sheet,
+    .post-filter-sheet::backdrop {
+      transition: none;
+    }
+  }
+  .post-filter-sheet-content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+  .post-filter-sheet-header,
+  .post-filter-sheet-footer {
+    @apply border-gray-200 dark:border-white/15;
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 20px;
+  }
+  .post-filter-sheet-header {
+    padding-top: max(16px, env(safe-area-inset-top));
+    border-bottom-width: 1px;
+  }
+  .post-filter-sheet-header h2 {
+    margin: 0;
+    font-size: 1.125rem;
+  }
+  .post-filter-close {
+    display: inline-flex;
+    width: 44px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+  .post-filter-sheet-body {
+    display: flex;
+    flex: 1;
+    min-height: 0;
+    flex-direction: column;
+    gap: 24px;
+    overflow-y: auto;
+    padding: 24px 20px;
+  }
+  .post-filter-sheet-body .filter-select {
+    width: 100%;
+    font-size: 16px;
+  }
+  .post-filter-sheet-footer {
+    padding-bottom: max(16px, env(safe-area-inset-bottom));
+    border-top-width: 1px;
+  }
+  .post-filter-apply {
+    @apply bg-primary text-white;
+    display: inline-flex;
+    flex: 1;
+    min-height: 48px;
+    border: 0;
+    font-weight: 600;
+  }
+  .post-filter-trigger:focus-visible,
+  .post-filter-close:focus-visible,
+  .post-filter-apply:focus-visible {
+    @apply outline-2 outline-offset-2 outline-primary;
+  }
+  @media (width < 768px) {
+    [data-post-filter-sheet-ready] .post-filter-bar {
+      flex-wrap: nowrap;
+      gap: 8px;
+      padding-bottom: 0;
+    }
+    [data-post-filter-sheet-ready] .post-filter-bar > .post-filter-control,
+    [data-post-filter-sheet-ready] .post-filter-bar > .post-filter-reset {
+      display: none;
+    }
+    [data-post-filter-sheet-ready] .post-filter-search {
+      flex: 1;
+      min-width: 0;
+    }
+    [data-post-filter-sheet-ready] .post-filter-trigger {
+      display: inline-flex;
+      flex-shrink: 0;
+    }
+    .post-filter-search input {
+      font-size: 16px;
     }
   }
   .post-filter-control .filter-select[data-filter-active="false"] {

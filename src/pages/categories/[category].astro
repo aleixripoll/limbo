@@ -11,6 +11,7 @@ import PostSearch from "@components/PostSearch.astro";
 import PostFilterReset from "@components/PostFilterReset.astro";
 import YearFilter from "@components/YearFilter.astro";
 import LangFilter from "@components/LangFilter.astro";
+import PostFilterBar from "@components/PostFilterBar.astro";
 
 export async function getStaticPaths() {
   const categories = await getTaxonomy("posts", "categories");
@@ -43,12 +44,12 @@ const title = humanize(category || "");
           {title}
         </h1>
       </div>
-      <div class="post-filter-bar">
+      <PostFilterBar>
         <PostSearch />
         <YearFilter baseUrl={baseUrl} allHref={Astro.url.pathname} years={years} currentYear={null} />
         <LangFilter baseUrl={baseUrl} allHref={Astro.url.pathname} langs={langs} currentLang={null} />
         <PostFilterReset href={Astro.url.pathname} />
-      </div>
+      </PostFilterBar>
       <Posts posts={sortedPosts} />
     </div>
   </div>

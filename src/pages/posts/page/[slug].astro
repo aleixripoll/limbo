@@ -9,6 +9,7 @@ import PostSearch from "@components/PostSearch.astro";
 import PostFilterReset from "@components/PostFilterReset.astro";
 import YearFilter from "@components/YearFilter.astro";
 import LangFilter from "@components/LangFilter.astro";
+import PostFilterBar from "@components/PostFilterBar.astro";
 
 export async function getStaticPaths() {
   const posts = await getSinglePage("posts");
@@ -41,12 +42,12 @@ const baseUrl = import.meta.env.BASE_URL;
 <Base>
   <section class="section">
     <div class="layout-container" data-post-listing>
-      <div class="post-filter-bar">
+      <PostFilterBar>
         <PostSearch />
         <YearFilter baseUrl={baseUrl} allHref={`${baseUrl}posts`} years={years} currentYear={null} />
         <LangFilter baseUrl={baseUrl} allHref={`${baseUrl}posts`} langs={langs} currentLang={null} />
         <PostFilterReset />
-      </div>
+      </PostFilterBar>
       <Posts className="mb-8 md:mb-16" posts={sortedPosts} initialPosts={currentPosts} />
       <Pagination section="posts" totalPages={totalPages} currentPage={currentPage} />
     </div>

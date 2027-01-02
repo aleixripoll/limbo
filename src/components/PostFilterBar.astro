@@ -1,0 +1,122 @@
+---
+import { IoCloseOutline, IoOptionsOutline } from "react-icons/io5";
+import { BiReset } from "react-icons/bi";
+---
+
+<div class="post-filter-bar">
+  <slot />
+  <button type="button" class="post-filter-trigger" data-post-filter-trigger aria-haspopup="dialog" aria-expanded="false" aria-controls="post-filter-sheet">
+    <IoOptionsOutline aria-hidden="true" />
+    <span>Filtres</span>
+    <span class="post-filter-count" data-post-filter-count hidden></span>
+  </button>
+  <dialog id="post-filter-sheet" class="post-filter-sheet" aria-labelledby="post-filter-sheet-title">
+    <form class="post-filter-sheet-content" method="dialog">
+      <header class="post-filter-sheet-header">
+        <h2 id="post-filter-sheet-title">Filtres</h2>
+        <button type="button" class="post-filter-close" data-post-filter-close aria-label="Tancar els filtres" autofocus>
+          <IoCloseOutline aria-hidden="true" />
+        </button>
+      </header>
+      <div class="post-filter-sheet-body">
+        <label class="post-filter-control">
+          <span>Any</span>
+          <select class="filter-select" data-post-filter-draft="year"></select>
+        </label>
+        <label class="post-filter-control">
+          <span>Idioma</span>
+          <select class="filter-select" data-post-filter-draft="lang"></select>
+        </label>
+      </div>
+      <footer class="post-filter-sheet-footer">
+        <button type="button" class="post-filter-reset" data-post-filter-clear aria-label="Netejar els filtres" title="Netejar els filtres">
+          <BiReset aria-hidden="true" />
+        </button>
+        <button type="submit" class="post-filter-apply">Mostrar resultats</button>
+      </footer>
+    </form>
+  </dialog>
+</div>
+
+<script>
+  function initializeFilterSheets() {
+    document.querySelectorAll<HTMLButtonElement>("[data-post-filter-trigger]").forEach(trigger => {
+      if (trigger.dataset.sheetBound) return;
+      const root = trigger.closest<HTMLElement>("[data-post-listing]");
+      const dialog = root?.querySelector<HTMLDialogElement>(".post-filter-sheet");
+      const year = root?.querySelector<HTMLSelectElement>("[data-year-filter]");
+      const lang = root?.querySelector<HTMLSelectElement>("[data-lang-filter]");
+      const draftYear = dialog?.querySelector<HTMLSelectElement>('[data-post-filter-draft="year"]');
+      const draftLang = dialog?.querySelector<HTMLSelectElement>('[data-post-filter-draft="lang"]');
+      if (!root || !dialog || !year || !lang || !draftYear || !draftLang) return;
+      trigger.dataset.sheetBound = "true";
+      root.dataset.postFilterSheetReady = "true";
+      const pairs = [[year, draftYear], [lang, draftLang]] as const;
+      const count = trigger.querySelector<HTMLElement>("[data-post-filter-count]");
+      const updateCount = () => {
+        const active = pairs.filter(([select]) => Boolean(select.selectedOptions[0]?.dataset.filterValue)).length;
+        if (count) {
+          count.textContent = String(active);
+          count.hidden = active === 0;
+        }
+      };
+      let previousOverflow = "";
+      trigger.addEventListener("click", () => {
+        for (const [select, draft] of pairs) {
+          draft.replaceChildren(...[...select.options].map(option => option.cloneNode(true)));
+          draft.value = select.value;
+        }
+        previousOverflow = document.body.style.overflow;
+        dialog.showModal();
+        document.body.style.overflow = "hidden";
+        trigger.setAttribute("aria-expanded", "true");
+      });
+      dialog.addEventListener("close", () => {
+        document.body.style.overflow = previousOverflow;
+        trigger.setAttribute("aria-expanded", "false");
+      });
+      dialog.querySelector("[data-post-filter-close]")?.addEventListener("click", () => dialog.close());
+      dialog.addEventListener("click", event => {
+        if (event.target !== dialog) return;
+        const bounds = dialog.getBoundingClientRect();
+        if (event.clientX < bounds.left || event.clientX > bounds.right ||
+            event.clientY < bounds.top || event.clientY > bounds.bottom) dialog.close();
+      });
+      dialog.querySelector("[data-post-filter-clear]")?.addEventListener("click", () => {
+        draftYear.selectedIndex = 0;
+        draftLang.selectedIndex = 0;
+      });
+      dialog.querySelector("form")?.addEventListener("submit", event => {
+        event.preventDefault();
+        const yearValue = draftYear.selectedOptions[0]?.dataset.filterValue ?? "";
+        const langValue = draftLang.selectedOptions[0]?.dataset.filterValue ?? "";
+        dialog.close();
+        if (root.hasAttribute("data-post-filter-local")) {
+          year.value = draftYear.value;
+          lang.value = draftLang.value;
+          year.dispatchEvent(new Event("change", { bubbles: true }));
+          updateCount();
+          return;
+        }
+        const href = yearValue ? draftYear.value : langValue ? draftLang.value : year.options[0].value;
+        const url = new URL(href, window.location.href);
+        if (yearValue && langValue) url.searchParams.set("lang", langValue);
+        const query = root.querySelector<HTMLInputElement>("[data-post-search]")?.value.trim();
+        if (query) url.searchParams.set("q", query);
+        window.location.href = url.href;
+      });
+      root.addEventListener("change", updateCount);
+      queueMicrotask(updateCount);
+      const desktop = window.matchMedia("(min-width: 768px)");
+      const closeOnDesktop = () => { if (desktop.matches && dialog.open) dialog.close(); };
+      desktop.addEventListener("change", closeOnDesktop);
+      document.addEventListener("astro:before-swap", () => {
+        if (dialog.open) dialog.close();
+        desktop.removeEventListener("change", closeOnDesktop);
+      }, { once: true });
+    });
+  }
+
+  initializeFilterSheets();
+  document.addEventListener("astro:page-load", initializeFilterSheets);
+</script>
