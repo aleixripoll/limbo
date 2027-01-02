@@ -1255,7 +1255,7 @@
     @apply mx-0 md:mx-1;
   }
   .nav-link {
-    @apply flex items-center justify-start gap-2 rounded-lg px-3 py-2.5 font-primary text-base text-text transition dark:text-light md:px-4 md:py-2.5;
+    @apply flex items-center justify-start gap-2 rounded-lg px-3 py-2.5 font-primary text-base text-[#6e6f71] transition dark:text-light md:px-4 md:py-2.5;
     font-weight: 400;
     -webkit-tap-highlight-color: transparent;
   }
