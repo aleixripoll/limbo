@@ -3,6 +3,7 @@
     "default": {
       "theme_color": {
         "primary": "#0284c7",
+        "primary_dark": "#60a5fa",
         "body": "#fff",
         "border": "#D5D5D5",
         "theme_light": "#FAFAFA",

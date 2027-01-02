@@ -44,7 +44,8 @@ function hexToRgbChannels(hex: string) {
   return `${parseInt(n.slice(0, 2), 16)} ${parseInt(n.slice(2, 4), 16)} ${parseInt(n.slice(4, 6), 16)}`;
 }
 const primaryRgb = hexToRgbChannels(themeColors.primary);
-const primaryVarsCss = `:root{--color-primary-rgb:${primaryRgb}}`;
+const primaryRgbDark = hexToRgbChannels(themeColors.primary_dark);
+const primaryVarsCss = `:root{--color-primary-rgb:${primaryRgb}}html.dark{--color-primary-rgb:${primaryRgbDark}}`;
 ---
 
 <!DOCTYPE html>
