@@ -37,6 +37,11 @@ Obsolete synthetic-default-import configuration is omitted.
 | [`src/config/menu.json`](src/config/menu.json) | Header and footer navigation |
 | [`src/config/social.json`](src/config/social.json) | Social links for the footer |
 
+`colors.default.theme_color.primary` in `src/config/theme.json` defines the
+shared blue accent for both light and dark modes. It supplies the global
+`--color-primary-rgb` CSS variable used by Tailwind's primary utilities and the
+moon icon.
+
 `astro.config.mjs` uses Vercel's production domain for `site`, falling back to the
 deployment domain or `config.json`'s local development URL. `DEPLOY_SITE_URL` and
 `DEPLOY_BASE_PATH` override the domain and base path for other hosts.
