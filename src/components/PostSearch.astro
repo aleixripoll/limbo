@@ -38,8 +38,9 @@ import { IoCloseOutline, IoSearchOutline } from "react-icons/io5";
       const params = new URLSearchParams(window.location.search);
       const yearSelect = root.querySelector<HTMLSelectElement>("[data-year-filter]");
       const langSelect = root.querySelector<HTMLSelectElement>("[data-lang-filter]");
-      const year = params.get("year") ?? yearSelect?.selectedOptions[0]?.dataset.filterValue ?? "";
-      const language = params.get("lang") ?? langSelect?.selectedOptions[0]?.dataset.filterValue ?? "";
+      const localFilters = root.hasAttribute("data-post-filter-local");
+      let year = params.get("year") ?? yearSelect?.selectedOptions[0]?.dataset.filterValue ?? "";
+      let language = params.get("lang") ?? langSelect?.selectedOptions[0]?.dataset.filterValue ?? "";
       for (const [select, value] of [[yearSelect, year], [langSelect, language]] as const) {
         if (!select) continue;
         const option = [...select.options].find(option => option.dataset.filterValue === value);
@@ -66,11 +67,28 @@ import { IoCloseOutline, IoSearchOutline } from "react-icons/io5";
         const url = new URL(window.location.href);
         if (query) url.searchParams.set("q", input.value.trim());
         else url.searchParams.delete("q");
+        if (localFilters) {
+          if (year) url.searchParams.set("year", year);
+          else url.searchParams.delete("year");
+          if (language) url.searchParams.set("lang", language);
+          else url.searchParams.delete("lang");
+        }
         window.history.replaceState(window.history.state, "", url);
         root.dataset.postFiltersReady = "true";
       };
       input.value = params.get("q") ?? "";
       input.addEventListener("input", update);
+      if (localFilters) {
+        for (const select of [yearSelect, langSelect]) {
+          select?.addEventListener("change", () => {
+            year = yearSelect?.selectedOptions[0]?.dataset.filterValue ?? "";
+            language = langSelect?.selectedOptions[0]?.dataset.filterValue ?? "";
+            if (yearSelect) yearSelect.dataset.filterActive = String(Boolean(year));
+            if (langSelect) langSelect.dataset.filterActive = String(Boolean(language));
+            update();
+          });
+        }
+      }
       clear?.addEventListener("click", () => {
         input.value = "";
         update();

@@ -36,6 +36,7 @@ const { baseUrl, years, currentYear, allHref, disabled = false } = Astro.props;
     const target = e.target;
     if (!(target instanceof HTMLSelectElement)) return;
     if (!target.matches("[data-year-filter]")) return;
+    if (target.closest("[data-post-filter-local]")) return;
     if (target.value) {
       const url = new URL(target.value, window.location.href);
       const query = new URLSearchParams(window.location.search).get("q");

@@ -9,6 +9,8 @@ import { sortByDate } from "@lib/utils/sortFunctions";
 import { BiCategoryAlt } from "react-icons/bi";
 import PostSearch from "@components/PostSearch.astro";
 import PostFilterReset from "@components/PostFilterReset.astro";
+import YearFilter from "@components/YearFilter.astro";
+import LangFilter from "@components/LangFilter.astro";
 
 export async function getStaticPaths() {
   const categories = await getTaxonomy("posts", "categories");
@@ -25,20 +27,28 @@ const { category } = Astro.params;
 const posts = await getSinglePage("posts");
 const filterByCategory = taxonomyFilter(posts, "categories", category);
 const sortedPosts = sortByDate(filterByCategory);
+const years = [...new Set(filterByCategory.flatMap(post => post.data.date ? [post.data.date.getFullYear()] : []))].sort((a, b) => b - a);
+const langs = [...new Set(filterByCategory.flatMap(post => post.data.lang ? [post.data.lang] : []))].sort();
+const baseUrl = import.meta.env.BASE_URL;
 
 const title = humanize(category || "");
 ---
 
 <Base title={title || "Category"}>
   <div class="section">
-    <div class="layout-container" data-post-listing>
+    <div class="layout-container" data-post-listing data-post-filter-local>
       <div class="mt-8 mb-12 flex items-center gap-3">
         <h1 class="h2 flex items-center gap-2 text-gray-500 dark:text-gray-400">
           <BiCategoryAlt className="h-6 w-6 shrink-0" />
           {title}
         </h1>
       </div>
-      <div class="post-filter-bar"><PostSearch /><PostFilterReset href={Astro.url.pathname} /></div>
+      <div class="post-filter-bar">
+        <PostSearch />
+        <YearFilter baseUrl={baseUrl} allHref={Astro.url.pathname} years={years} currentYear={null} />
+        <LangFilter baseUrl={baseUrl} allHref={Astro.url.pathname} langs={langs} currentLang={null} />
+        <PostFilterReset href={Astro.url.pathname} />
+      </div>
       <Posts posts={sortedPosts} />
     </div>
   </div>

@@ -7,6 +7,8 @@ import { getSinglePage } from "@lib/contentParser.astro";
 import { sortByDate } from "@lib/utils/sortFunctions";
 import PostSearch from "@components/PostSearch.astro";
 import PostFilterReset from "@components/PostFilterReset.astro";
+import YearFilter from "@components/YearFilter.astro";
+import LangFilter from "@components/LangFilter.astro";
 
 export async function getStaticPaths() {
   const posts = await getSinglePage("posts");
@@ -31,12 +33,20 @@ const currentPage = slug && !isNaN(Number(slug)) ? Number(slug) : 1;
 const indexOfLastPost = currentPage * config.settings.pagination;
 const indexOfFirstPost = indexOfLastPost - config.settings.pagination;
 const currentPosts = sortedPosts.slice(indexOfFirstPost, indexOfLastPost);
+const years = [...new Set(posts.flatMap(post => post.data.date ? [post.data.date.getFullYear()] : []))].sort((a, b) => b - a);
+const langs = [...new Set(posts.flatMap(post => post.data.lang ? [post.data.lang] : []))].sort();
+const baseUrl = import.meta.env.BASE_URL;
 ---
 
 <Base title="Tots els articles">
   <section class="section">
     <div class="layout-container" data-post-listing>
-      <div class="post-filter-bar"><PostSearch /><PostFilterReset /></div>
+      <div class="post-filter-bar">
+        <PostSearch />
+        <YearFilter baseUrl={baseUrl} allHref={`${baseUrl}posts`} years={years} currentYear={null} />
+        <LangFilter baseUrl={baseUrl} allHref={`${baseUrl}posts`} langs={langs} currentLang={null} />
+        <PostFilterReset />
+      </div>
       <Posts className="mb-8 md:mb-16" posts={sortedPosts} initialPosts={currentPosts} />
       <Pagination section="posts" totalPages={totalPages} currentPage={currentPage} />
     </div>
