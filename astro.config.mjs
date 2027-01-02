@@ -15,6 +15,9 @@ export default defineConfig({
   base: process.env.DEPLOY_BASE_PATH || config.site.base_path || "/",
   trailingSlash: "ignore",
   compressHTML: true,
+  build: {
+    inlineStylesheets: "always",
+  },
   i18n: {
     defaultLocale: "ca",
     locales: ["ca", "es", "en"],

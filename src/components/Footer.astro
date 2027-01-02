@@ -3,8 +3,8 @@ import config from "@config/config.json";
 import menu from "@config/menu.json";
 ---
 
-<footer class="section mt-auto border-t-1 bg-gray-100 dark:bg-[#1b2434] border-gray-200 dark:border-gray-700">
-  <div class="mx-auto max-w-[1100px] px-4 text-center text-sm text-black/50 dark:text-[#838da2]">
+<footer class="section mt-auto border-t border-gray-200 bg-gray-100 dark:border-white/10 dark:bg-[#17202e]">
+  <div class="mx-auto max-w-[1100px] px-4 text-center text-sm text-gray-600 dark:text-[#838da2]">
     {/* footer menu */}
     {menu.footer.length > 0 && (
       <ul class="mb-4 space-x-4">
@@ -12,7 +12,7 @@ import menu from "@config/menu.json";
           <li class="inline-block">
             <a
               href={`${import.meta.env.BASE_URL}${e["url"]}`}
-              class="p-4 text-white/75 transition-all hover:text-primary"
+              class="p-4 transition-all hover:text-primary dark:text-white/75"
             >
               {e["name"]}
             </a>

@@ -17,6 +17,7 @@ const googleFontParams = [...new Set([rawPf, rawSf].filter(Boolean))]
     return `family=${encodeURIComponent(name).replace(/%20/g, "+")}${axes ? `:${axes}` : ""}`;
   })
   .join("&");
+const googleFontsUrl = `https://fonts.googleapis.com/css2?${googleFontParams ? `${googleFontParams}&` : ""}family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,500&display=swap`;
 
 // types for frontmatters
 export interface Props {
@@ -51,6 +52,7 @@ const primaryVarsCss = `:root{--color-primary-rgb:${primaryRgb}}html.dark{--colo
 <!DOCTYPE html>
 <html lang="en">
   <head>
+    <meta charset="utf-8" />
     <script is:inline>
       // This script is identical to the one in ThemeToggle.astro, but with "is:inline" parameter to
       // avoid light theme flickering on page load for browsers that do not support ViewTransitions.
@@ -90,7 +92,6 @@ const primaryVarsCss = `:root{--color-primary-rgb:${primaryRgb}}html.dark{--colo
       content="#111827"
     />
     <meta name="generator" content={Astro.generator} />
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
     {/* Prevents light theme flicker on load */}
     <style>
       html { background-color: #fefeff; }
@@ -101,18 +102,15 @@ const primaryVarsCss = `:root{--color-primary-rgb:${primaryRgb}}html.dark{--colo
     <!-- google font css -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    {
-      googleFontParams && (
-        <link
-          href={`https://fonts.googleapis.com/css2?${googleFontParams}&display=swap`}
-          rel="stylesheet"
-        />
-      )
-    }
     <link
-      href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,500&display=swap"
+      href={googleFontsUrl}
       rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
     />
+    <noscript>
+      <link href={googleFontsUrl} rel="stylesheet" />
+    </noscript>
 
     <!-- responsive meta -->
     <meta

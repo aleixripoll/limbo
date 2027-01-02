@@ -11,13 +11,14 @@ interface Props {
 
 const { className, posts, initialPosts } = Astro.props;
 const initialIds = initialPosts ? new Set(initialPosts.map(post => post.id)) : null;
+const priorityIds = new Set((initialPosts ?? posts).slice(0, 2).map(post => post.id));
 
 function getCoverDimensions(image: ImageMetadata) {
   const width = Math.min(640, image.width, Math.floor(image.height * 2 / 3));
   return {
     width,
     height: Math.round(width * 3 / 2),
-    widths: [180, 320, 480, 640].map(candidate => Math.min(candidate, width)),
+    widths: [...new Set([160, 180, 240, 320, 360, 480, 640].map(candidate => Math.min(candidate, width)))],
   };
 }
 ---
@@ -45,9 +46,10 @@ function getCoverDimensions(image: ImageMetadata) {
               alt={post.data.title}
               {...getCoverDimensions(post.data.image)}
               fit="cover"
-              sizes="(max-width: 639px) 50vw, (max-width: 899px) 33vw, (max-width: 1099px) 25vw, (max-width: 1279px) 20vw, 184px"
-              quality={80}
-              loading="lazy"
+              sizes="(max-width: 639px) calc(50vw - 23px), (max-width: 767px) calc(33.333vw - 24px), (max-width: 899px) calc(33.333vw - 29.333px), (max-width: 1023px) calc(25vw - 27px), (max-width: 1099px) calc(25vw - 31px), (max-width: 1279px) 191.2px, 156px"
+              quality={70}
+              loading={priorityIds.has(post.id) ? "eager" : "lazy"}
+              fetchpriority={priorityIds.has(post.id) ? "high" : "auto"}
             />
           ) : (
             <div class="post-cover-placeholder" aria-hidden="true">
