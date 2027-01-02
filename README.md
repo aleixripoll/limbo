@@ -51,6 +51,11 @@ Collections are defined in [`src/content.config.ts`](src/content.config.ts).
 
 Markdown uses **remark-toc** with heading `Taula de continguts` (see `astro.config.mjs`). Default locale for i18n is Catalan (`ca`), with `es` and `en` also listed in config.
 
+Post listings support single-year and language filters combined with
+title/description search. On mobile, the filter panel provides a year dropdown
+and tappable single-selection language blocks; desktop uses dropdowns.
+Category listings keep filters scoped to that category.
+
 ## Deployment
 
 - **Vercel**: Import the repository to enable automatic Git deployments.

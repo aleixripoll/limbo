@@ -23,10 +23,10 @@ import { BiReset } from "react-icons/bi";
           <span>Any</span>
           <select class="filter-select" data-post-filter-draft="year"></select>
         </label>
-        <label class="post-filter-control">
-          <span>Idioma</span>
-          <select class="filter-select" data-post-filter-draft="lang"></select>
-        </label>
+        <fieldset class="post-filter-language">
+          <legend>Idioma</legend>
+          <div class="post-filter-language-options" data-post-filter-draft="lang"></div>
+        </fieldset>
       </div>
       <footer class="post-filter-sheet-footer">
         <button type="button" class="post-filter-reset" data-post-filter-clear aria-label="Netejar els filtres" title="Netejar els filtres">
@@ -47,14 +47,13 @@ import { BiReset } from "react-icons/bi";
       const year = root?.querySelector<HTMLSelectElement>("[data-year-filter]");
       const lang = root?.querySelector<HTMLSelectElement>("[data-lang-filter]");
       const draftYear = dialog?.querySelector<HTMLSelectElement>('[data-post-filter-draft="year"]');
-      const draftLang = dialog?.querySelector<HTMLSelectElement>('[data-post-filter-draft="lang"]');
+      const draftLang = dialog?.querySelector<HTMLElement>('[data-post-filter-draft="lang"]');
       if (!root || !dialog || !year || !lang || !draftYear || !draftLang) return;
       trigger.dataset.sheetBound = "true";
       root.dataset.postFilterSheetReady = "true";
-      const pairs = [[year, draftYear], [lang, draftLang]] as const;
       const count = trigger.querySelector<HTMLElement>("[data-post-filter-count]");
       const updateCount = () => {
-        const active = pairs.filter(([select]) => Boolean(select.selectedOptions[0]?.dataset.filterValue)).length;
+        const active = [year, lang].filter(select => Boolean(select.selectedOptions[0]?.dataset.filterValue)).length;
         if (count) {
           count.textContent = String(active);
           count.hidden = active === 0;
@@ -62,10 +61,22 @@ import { BiReset } from "react-icons/bi";
       };
       let previousOverflow = "";
       trigger.addEventListener("click", () => {
-        for (const [select, draft] of pairs) {
-          draft.replaceChildren(...[...select.options].map(option => option.cloneNode(true)));
-          draft.value = select.value;
-        }
+        draftLang.replaceChildren(...[...lang.options].map(option => {
+          const label = document.createElement("label");
+          label.className = "post-filter-language-option";
+          const radio = document.createElement("input");
+          radio.type = "radio";
+          radio.name = "post-filter-language";
+          radio.value = option.value;
+          radio.checked = option.selected;
+          radio.required = true;
+          const text = document.createElement("span");
+          text.textContent = option.label.trim();
+          label.append(radio, text);
+          return label;
+        }));
+        draftYear.replaceChildren(...[...year.options].map(option => option.cloneNode(true)));
+        draftYear.value = year.value;
         previousOverflow = document.body.style.overflow;
         dialog.showModal();
         document.body.style.overflow = "hidden";
@@ -84,21 +95,24 @@ import { BiReset } from "react-icons/bi";
       });
       dialog.querySelector("[data-post-filter-clear]")?.addEventListener("click", () => {
         draftYear.selectedIndex = 0;
-        draftLang.selectedIndex = 0;
+        const allLanguages = draftLang.querySelector<HTMLInputElement>("input");
+        if (allLanguages) allLanguages.checked = true;
       });
       dialog.querySelector("form")?.addEventListener("submit", event => {
         event.preventDefault();
-        const yearValue = draftYear.selectedOptions[0]?.dataset.filterValue ?? "";
-        const langValue = draftLang.selectedOptions[0]?.dataset.filterValue ?? "";
+        const selectedLanguage = draftLang.querySelector<HTMLInputElement>("input:checked");
+        if (!selectedLanguage) throw new Error("No language option selected in the filter panel.");
         dialog.close();
         if (root.hasAttribute("data-post-filter-local")) {
           year.value = draftYear.value;
-          lang.value = draftLang.value;
+          lang.value = selectedLanguage.value;
           year.dispatchEvent(new Event("change", { bubbles: true }));
           updateCount();
           return;
         }
-        const href = yearValue ? draftYear.value : langValue ? draftLang.value : year.options[0].value;
+        const yearValue = draftYear.selectedOptions[0]?.dataset.filterValue ?? "";
+        const langValue = [...lang.options].find(option => option.value === selectedLanguage.value)?.dataset.filterValue ?? "";
+        const href = yearValue ? draftYear.value : langValue ? selectedLanguage.value : year.options[0].value;
         const url = new URL(href, window.location.href);
         if (yearValue && langValue) url.searchParams.set("lang", langValue);
         const query = root.querySelector<HTMLInputElement>("[data-post-search]")?.value.trim();
