@@ -1,13 +1,13 @@
 ---
 title: "Hawaii Meteor"
-description: "Jair Domínguez"
-authors: [ "Dr. Fenilalanino" ]
+author: "Jair Domínguez"
+description: "En un país devastat per la incompetència, quatre terroristes estrambòtics emprenen un viatge suïcida per assassinar el rei d'Espanya i proclamar unilateralment la independència de Catalunya."
+date: 2023-03-04
+publish_year: 2012
 image: ./cover.jpg
 categories: [ "literatura" ]
-tags: ["humor"]
 lang: ca
 draft: false
-date: 2023-03-04
 ---
 
 En Junior Montblanc va a cursets per gestionar la ràbia i ha llogat un petit xalet adossat en una urbanització als afores. Arriba a casa el primer dia i descobreix que els seus veïns són uns putos xarnegos: bandera espanyola, tovallola amb el toro, crits, gossos i el cotxe aparcat ocupant mig carrer. No hi ha lloc pel preciós cotxe d’en Junior, un Fiat Spider Sport del 68 amb el seient rebaixat i els pedals substituïts per paletes a la part posterior del volant.

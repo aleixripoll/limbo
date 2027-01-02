@@ -1,13 +1,13 @@
 ---
 title: "21 lessons for the 21st century"
-description: "Yuval Noah Harari"
-authors: ["Dra. Valina"]
+author: "Yuval Noah Harari"
+description: "How can we protect ourselves from nuclear war, ecological cataclysms and technological disruptions? What can we do about the epidemic of fake news or the threat of terrorism?"
+date: 2021-10-07
+publish_year: 2018
 image: ./cover.jpg
-categories: ["literatura"]
-tags: ["historia", "filosofia"]
+categories: [ "literatura" ]
 lang: en
 draft: false
-date: 2021-10-07
 ---
 
 Truth and power can travel together only so far. Sooner or later they go their separate ways. If you want power at some point you will have to spread fictions. If you want to know the truth about the world, at some point you will have to renounce power. You will have to admit things - for example about the sources of your own power - that will anger allies, dishearten followers or undermine social harmony. (...)

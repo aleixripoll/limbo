@@ -1,9 +1,7 @@
 ---
 title: "Bob 109: The logic"
-authors: ["Dra. Valina", "Natilla"]
-categories: [ "Dibuixos" ]
-tags: []
-lang: en
-image: ./bob9_logic.webp
 date: 2015-09-14
+image: ./bob9_logic.webp
+categories: [ "Dibuixos" ]
+lang: en
 ---

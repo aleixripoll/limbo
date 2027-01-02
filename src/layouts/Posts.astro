@@ -31,6 +31,7 @@ function getCoverDimensions(image: ImageMetadata) {
         data-post-slug={post.id}
         data-post-year={post.data.date?.getFullYear()}
         data-post-lang={post.data.lang ?? ""}
+        data-post-description={post.data.description}
         data-initial-hidden={initialIds && !initialIds.has(post.id) ? "true" : undefined}
         hidden={initialIds !== null && !initialIds.has(post.id)}
       >
@@ -58,8 +59,8 @@ function getCoverDimensions(image: ImageMetadata) {
           )}
           <div class="post-cover-caption">
             <h3 class="post-cover-title">{post.data.title}</h3>
-            {post.data.description && (
-              <p class="post-cover-description">{post.data.description}</p>
+            {(post.data.author || post.data.description) && (
+              <p class="post-cover-description">{post.data.author || post.data.description}</p>
             )}
           </div>
         </a>

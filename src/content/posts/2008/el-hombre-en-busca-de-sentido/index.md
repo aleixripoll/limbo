@@ -1,12 +1,12 @@
 ---
 title: "El hombre en busca de sentido"
-description: "Psicología en un campo de concentración, por Viktor Frankl."
-authors: ["Dr. Fenilalanino"]
-image: ./cover.jpg
-categories: ["literatura"]
-tags: ["psicologia"]
-draft: false
+author: "Viktor Frankl"
+description: "El hombre en busca de sentido es el estremecedor relato en el que Viktor Frankl nos narra su experiencia en los campos de concentración. Durante esos años sintió en su propio ser lo que significaba una existencia absolutamente desprovista de todo, salvo de la existencia misma."
 date: 2008-05-31
+publish_year: 1946
+image: ./cover.jpg
+categories: [ "literatura" ]
+draft: false
 ---
 
 Por regla general, los recién llegados no sabían nada de las condiciones de un campo de concentración. Al entrar en él, las mentes de los prisioneros sufrían un cambio. Con el fin de la incertidumbre venía la incertidumbre del fin. Era imposible prever cuándo y cómo terminaría aquella existencia, caso de tener fin. El vocablo latín finis tiene dos significados: final y meta a alcanzar. El hombre que no podía ver el fin de su "existencia provisional", tampoco podía aspirar a una meta última en la vida. Cesaba de vivir para el futuro en contraste con el hombre normal. Por consiguiente cambiaba toda la estructura de su vida íntima. El obrero parado, por ejemplo, está en una posición similar. Su existencia es provisional en ese momento y, en cierto sentido, no puede vivir para el futuro ni marcarse una meta.

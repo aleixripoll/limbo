@@ -1,13 +1,13 @@
 ---
 title: Thinking in Systems
-authors: ["Dr. Fenilalanino"]
+author: "Donella H. Meadows"
+description: "Some of the biggest problems facing the world—war, hunger, poverty, and environmental degradation—are essentially system failures. They cannot be solved by fixing one piece in isolation from the others, because even seemingly minor details have enormous power to undermine the best efforts of too-narrow thinking."
+date: 2026-09-23
+publish_year: 2008
 image: ./cover.jpg
-categories: ["literatura"]
-tags: []
+categories: [ "literatura" ]
 lang: en
 draft: false
-date: 2026-09-23
-description: "Donella H. Meadows"
 ---
 
 Systems thinking has taught me to trust my intuition more and my figuring-out rationality less, to lean on both as much as I can, but still to be prepared for surprises. Working with systems, on the computer, in nature, among people, in organizations, constantly reminds me of how incomplete my mental models are, how complex the world is, and how much I don’t know.

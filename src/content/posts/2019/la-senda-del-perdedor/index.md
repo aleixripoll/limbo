@@ -1,12 +1,12 @@
 ---
 title: "La senda del perdedor"
-description: "Charles Bukowski"
-authors: [ "Dr. Fenilalanino" ]
+author: "Charles Bukowski"
+description: "Una novela autobiográfica que nos muestra una visión bien distinta del «Sueño Americano», una visión «desde abajo», desde los pisoteados y humillados: la infancia, adolescencia y juventud de Henry Chinaski, en Los Ángeles, durante los años de la Depresión y la Segunda Guerra Mundial."
+date: 2019-09-06
+publish_year: 1982
 image: ./cover.jpg
 categories: [ "literatura" ]
-tags: []
 draft: false
-date: 2019-09-06
 ---
 
 La instrucción me mantenía apartado de los deportes mientras los demás chicos los practicaban todos los días. Formaban equipos colegiales, ganaban sus partidos y conquistaban a las chicas. La mayoría de mis días transcurrían haciendo marchas bajo el sol.

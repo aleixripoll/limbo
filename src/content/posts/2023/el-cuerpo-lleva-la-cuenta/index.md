@@ -1,12 +1,12 @@
 ---
 title: "El cuerpo lleva la cuenta"
-description: "Bessel van der Kolk"
-authors: [ "Dra. Valina" ]
+author: "Bessel van der Kolk"
+description: "Basándose en más de treinta años en la vanguardia de la investigación y la práctica clínica, Bessel van der Kolk muestra que el terror y el aislamiento remodelan tanto el cerebro como el cuerpo."
+date: 2023-06-10
+publish_year: 2014
 image: ./cover.jpg
 categories: [ "literatura" ]
-tags: ["psicologia"]
 draft: false
-date: 2023-06-10
 ---
 
 Lyons-Ruth estaba especialmente interesada en el fenómeno de la disociación, cuya manifestación es sentirse perdido, abrumado, abandonado y desconectado del mundo y verse uno mismo como una persona no querida, vacía, inútil, atrapada y asfixiada. Descubrió una relación «sorprendente e inesperada» entre la desafección materna y la falta de sincronía durante los dos primeros años de vida y los síntomas disociativos en la edad adulta temprana.

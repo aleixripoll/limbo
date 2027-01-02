@@ -1,13 +1,13 @@
 ---
 title: Platform Engineering
-authors: ["Dr. Fenilalanino"]
+author: "Camille Fournier, Ian Nowland"
+description: "A guide for technical, product and people leaders."
+date: 2026-08-30
+publish_year: 2024
 image: ./cover.jpg
-categories: ["literatura"]
-tags: []
+categories: [ "literatura" ]
 lang: en
 draft: false
-date: 2026-08-30
-description: "Camille Fournier, Ian Nowland"
 ---
 
 ## The Risks of Single-Focus Platform Teams

@@ -1,13 +1,11 @@
 ---
 title: "Grim Fandango"
 description: "Point and click nostalgia, per Lucasarts."
-authors: ["Dr. Fenilalanino"]
+date: 2012-11-12
 image: ./cover.webp
 categories: ["jocs"]
-tags: ["humor"]
 lang: en
 draft: false
-date: 2012-11-12
 ---
 
 &mdash; How's the flow tonight?

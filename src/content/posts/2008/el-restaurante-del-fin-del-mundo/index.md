@@ -1,12 +1,12 @@
 ---
 title: "El restaurante del fin del mundo"
-description: "Segunda parte de la Guía del autoestopista galáctico, de Douglas Adams."
-authors: ["Dr. Fenilalanino"]
-image: ./cover.jpeg
-categories: ["literatura"]
-tags: ["humor", "ciència ficció"]
-draft: false
+author: "Douglas Adams"
+description: "Segunda parte de la «trilogía en cinco partes» de La guía del autoestopista galáctico."
 date: 2008-06-05
+publish_year: 1980
+image: ./cover.jpeg
+categories: [ "literatura" ]
+draft: false
 ---
 
 La Guía del autoestopista galáctico es un compañero indispensable para todos aquellos que se sientan inclinados a encontrar un sentido a la vida en un Universo infinitamente confuso y complejo, porque si bien no espera ser útil o instructiva en todos los aspectos, al menos sostiene de manera tranquilizadora que si hay una inexactitud, se trata de un error definitivo. En casos de discrepancias importantes, siempre es la realidad quien se equivoca.

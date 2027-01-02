@@ -1,12 +1,10 @@
 ---
 title: "Soy una jaula"
 description: "Cites de Franz Kafka."
-authors: [ "Dr. Fenilalanino" ]
+date: 2022-09-11
 image: ./cover.webp
 categories: [ "Cites", "dibuixos" ]
-tags: [ "frases", "filosofia" ]
 draft: false
-date: 2022-09-11
 ---
 
 > A partir de cierto punto no hay retorno. Ese es el punto que hay que alcanzar.

@@ -1,17 +1,16 @@
 ---
-title: "Lletra"
-description: "Poema de Miquel Martí i Pol."
-authors: ["Dra. Valina"]
-image: ./pexels-pixabay-40141.jpg
-image_attribution:
-    author: Pixabay
-    url: https://www.pexels.com/ca-es/foto/home-brac-ma-a-l-aire-lliure-40141/
+title: "Llibre d'absències"
+author: "Miquel Martí i Pol"
+description: "Poema «Lletra» de Miquel Martí i Pol."
+date: 2022-09-01
+publish_year: 1985
+image: ./cover.webp
 categories: ["literatura"]
-tags: ["poesia"]
 lang: ca
 draft: false
-date: 2022-09-01
 ---
+
+# Lletra
 
 Ara que estic ben sol i és nit a fora\
 t’escric només per dir-te que les coses\

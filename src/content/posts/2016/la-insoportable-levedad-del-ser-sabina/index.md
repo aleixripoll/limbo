@@ -1,12 +1,12 @@
 ---
 title: "La insoportable levedad del ser (Sabina)"
-description: "Milan Kundera"
-authors: [ "Dr. Fenilalanino" ]
+author: "Milan Kundera"
+description: "La insoportable levedad del ser narra una extraordinaria historia de amor, es decir, de celos, sexo, traiciones, muerte y, también, de las debilidades y paradojas de Teresa, Tomás, Franz y Sabina, cuyos destinos se entrelazan irremediablemente."
+date: 2016-03-16
+publish_year: 1984
 image: ./cover.jpg
 categories: [ "literatura" ]
-tags: [ "societat", "filosofia" ]
 draft: false
-date: 2016-03-16
 ---
 
 Después de cuatro años pasados en Ginebra, Sabina se fue a vivir a París y no era capaz de recuperarse de la melancolía. Si alguien le hubiera preguntado qué le había pasado, no habría encontrado palabras para explicarlo.

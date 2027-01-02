@@ -1,13 +1,11 @@
 ---
 title: "Pa i cereals"
 description: "Blat contra tots."
-authors: ["Dra. Valina"]
+date: 2024-02-27
 image: ./pa_suspects.png
 categories: ["apunts", "dibuixos"]
-tags: ["nutrició", "pa", "gluten"]
 lang: ca
 draft: false
-date: 2024-02-27
 ---
 
 # Taula de continguts

@@ -1,13 +1,11 @@
 ---
 title: "Ergo Proxy"
 description: "Anime filosòfic."
-authors: ["Dr. Fenilalanino"]
+date: 2009-04-01
 image: ./cover.jpg
 categories: ["cine"]
-tags: ["tv", "anime", "filosofia"]
 lang: en
 draft: false
-date: 2009-04-01
 ---
 
 Sweet is sleep to me\

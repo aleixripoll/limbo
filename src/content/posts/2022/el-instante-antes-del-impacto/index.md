@@ -1,12 +1,12 @@
 ---
 title: "El instante antes del impacto"
-description: "Glòria de Castro"
-authors: [ "Dra. Valina" ]
+author: "Glòria de Castro"
+description: "El año en que se produce una ola de suicidios en la sede francesa de una compañía de telecomunicaciones, la protagonista de esta historia entra a trabajar para su filial en Madrid. Pronto se ve sometida a mobbing: no le encargan ni una sola tarea. Cada día llega a la oficina y se enfrenta a seis horas de nada. Todo ese tiempo vacío le sirve para idear, en respuesta, un plan de venganza personal contra la economía global y las políticas laborales."
+date: 2022-10-30
+publish_year: 2022
 image: ./cover.jpg
 categories: [ "literatura" ]
-tags: [ "humor", "societat" ]
 draft: false
-date: 2022-10-30
 ---
 
 Después de unos cuantos fracasos de pareja, preferí salir con hombres de lugares lejanos. Milán. Ámsterdam. Suecia.

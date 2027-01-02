@@ -1,12 +1,12 @@
 ---
 title: "Skagboys"
-description: "Precuela de Trainspotting, de Irvine Welsh."
-authors: ["Dr. Fenilalanino"]
-image: ./cover.jpeg
-categories: ["literatura"]
-tags: ["humor", "societat"]
-draft: false
+author: "Irvine Welsh"
+description: "Casi veinte años después de Trainspotting, Welsh presenta una precuela que cuenta cómo sus personajes se engancharon a la heroína."
 date: 2017-07-13
+publish_year: 2012
+image: ./cover.jpeg
+categories: [ "literatura" ]
+draft: false
 ---
 
 A Renton parece fascinarle el poli socorrista, un mutante alto, delgado, con la cabeza rapada y piel cetrina. Tiene unos ojos como risueños que no casan con la raja cruel que tiene por boca.

@@ -1,12 +1,12 @@
 ---
 title: "La civilización empática"
-description: "Jeremy Rifkin"
-authors: [ "Dr. Fenilalanino" ]
+author: "Jeremy Rifkin"
+description: "En esta contundente y novedosa interpretación de la historia de la civilización, Jeremy Rifkin, autor de numerosos best-sellers, analiza la evolución de la empatía, una capacidad que ha ejercido una poderosa influencia en nuestro desarrollo y que, probablemente, determinará nuestro futuro como especie."
+date: 2013-07-14
+publish_year: 2009
 image: ./cover.jpg
 categories: [ "literatura" ]
-tags: ["societat", "biologia"]
 draft: false
-date: 2013-07-14
 ---
 
 

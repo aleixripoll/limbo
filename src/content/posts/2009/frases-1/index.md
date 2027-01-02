@@ -1,15 +1,13 @@
 ---
 title: "Frases #1"
 description: "Recull de frases, primer volum."
-authors: ["Dr. Fenilalanino"]
+date: 2009-03-15
 image: ./pexels-nitin-arya-1029141.jpg
 image_attribution:
     author: Nitin Arya
     url: https://www.pexels.com/ca-es/foto/fosc-llibre-llum-del-sol-pagines-1029141/
 categories: ["Cites"]
-tags: ["frases"]
 draft: false
-date: 2009-03-15
 ---
 
 A algunos hombres los disfraces no los disfrazan, sino los revelan. Cada uno se disfraza de aquello que es por dentro.\

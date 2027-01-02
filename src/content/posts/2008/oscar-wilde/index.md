@@ -1,12 +1,10 @@
 ---
 title: "Citas de Oscar Wilde"
 description: "1854 - 1900"
-authors: ["Dr. Fenilalanino"]
+date: 2008-06-05
 image: ./cover.webp
 categories: ["Cites"]
-tags: ["frases"]
 draft: false
-date: 2008-06-05
 ---
 
 > La mujer representa el triunfo de la materia sobre la inteligencia; de la misma manera que el hombre representa el triunfo de la inteligencia sobre la moral.

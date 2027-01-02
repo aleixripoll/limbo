@@ -1,15 +1,13 @@
 ---
 title: "Frases #2"
 description: "Recull de frases, segon volum."
-authors: ["Dr. Fenilalanino"]
+date: 2009-03-17
 image: ./pexels-janko-ferlic-590493.jpg
 image_attribution:
     author: Janko Ferlic
     url: https://www.pexels.com/ca-es/foto/llums-llibres-desenfocament-bombeta-590493/
 categories: ["Cites"]
-tags: ["frases"]
 draft: false
-date: 2009-03-17
 ---
 
 Disculpen si les llamo caballeros, pero es que no les conozco muy bien.\

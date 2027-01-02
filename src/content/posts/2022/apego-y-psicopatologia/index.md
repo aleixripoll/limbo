@@ -1,12 +1,12 @@
 ---
 title: "Apego y psicopatología: la ansiedad y su origen"
-description: Manuel Hernández Pacheco
-authors: [ "Dra. Valina" ]
+author: "Manuel Hernández Pacheco"
+description: "Análisis de las patologías que surgen en la adolescencia y la edad adulta y su origen en relaciones de apego inseguro con la familia durante la infancia."
+date: 2022-10-04
+publish_year: 2017
 image: ./cover.jpg
 categories: [ "literatura" ]
-tags: ["psicologia"]
 draft: false
-date: 2022-10-04
 ---
 
 La sensación de vergüenza patológica va siempre relacionada con la creencia de «no valgo», es decir, soy defectuoso. Esta percepción distorsionada de la realidad se compensa con acciones que ayuden a reducir el malestar. Quiero resaltar el gradiente de dos tipos de personalidad muy comunes para reducir la sensación de malestar:

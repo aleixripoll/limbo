@@ -1,13 +1,13 @@
 ---
 title: 100 Things Every Designer Needs to Know About People
-authors: ["Dr. Fenilalanino"]
+author: "Susan M. Weinschenk"
+description: "Apply psychology and behavioral science to web, UX, and graphic design."
+date: 2026-09-29
+publish_year: 2011
 image: ./cover.png
-categories: ["literatura"]
-tags: []
+categories: [ "literatura" ]
 lang: en
 draft: false
-date: 2026-09-29
-description: "Susan M. Weinschenk"
 ---
 
 Remembering traumatic or dramatic events in great detail is called flashbulb memory. Emotions are processed in the amygdala, which is very close to the hippocampus, which is involved in the long-term coding of information into memories. So it’s no surprise to psychologists that emotionally laden memories might be very strong and remembered vividly.

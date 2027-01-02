@@ -1,11 +1,9 @@
 ---
 title: "Clint adventures"
 description: "Quan estàs avorrit fas qualsevol cosa, com viatjar a altres planetes, o dibuixar."
-authors: ["Dra. Valina", "Natilla"]
 date: 2023-10-07
-categories: [ Dibuixos ]
 image: ./cover.jpg
-tags: []
+categories: [ Dibuixos ]
 lang: ca
 ---
 

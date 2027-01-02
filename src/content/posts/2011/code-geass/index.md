@@ -1,13 +1,11 @@
 ---
 title: "Code Geass"
 description: "Anime de Ichirō Ōkouchi."
-authors: ["Dr. Fenilalanino"]
+date: 2011-06-06
 image: ./cover.jpg
 categories: ["cine"]
-tags: ["tv", "anime"]
 lang: en
 draft: false
-date: 2011-06-06
 ---
 
 > False tears bring pain to those around you. A false smile brings pain to oneself.

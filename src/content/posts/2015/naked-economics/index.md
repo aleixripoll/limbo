@@ -1,12 +1,12 @@
 ---
 title: "Naked economics"
-description: "Charles Wheelan"
-authors: ["Dr. Fenilalanino"]
-image: ./cover.jpg
-categories: ["literatura"]
-tags: ["economia"]
-draft: false
+author: "Charles Wheelan"
+description: "For all the discussion of Alan Greenspan in the media, does anyone know what the Fed actually does? And what about those blackouts in California? Were they a conspiracy on the part of the power companies? Economics is life. There's no way to understand the important issues without it."
 date: 2015-08-30
+publish_year: 2002
+image: ./cover.jpg
+categories: [ "literatura" ]
+draft: false
 ---
 
 To give you some sense of how modern money is a confidence game, consider a bizarre phenomenon in India. Most Indians involved in commerce —shopkeepers, taxi drivers, etc.— will not accept a torn, crumpled, or overly soiled rupee note. Since other Indians know that many of their countrymen will not accept torn notes, they will not accept them either.

@@ -1,13 +1,13 @@
 ---
 title: "Syrup"
-description: "Max Barry"
-authors: [ "Dr. Fenilalanino" ]
+author: "Max Barry"
+description: "When Scat comes up with the idea for the hottest new soda ever, he's sure he'll retire the next rich, savvy marketing success story. But in the treacherous waters of corporate America there are no sure things--and suddenly Scat has to save not only his idea but his yet-to-be-realized career. With the help of the scarily beautiful and brainy 6, he sets out on a mission to reclaim the fame and fortune that, time and again, eludes him."
+date: 2011-11-17
+publish_year: 1999
 image: ./cover.jpg
 categories: [ "literatura" ]
-tags: ["marketing", "humor"]
 lang: en
 draft: false
-date: 2011-11-17
 ---
 
 If you have a men's magazine in the vicinity, I'd like you to flip to the "model profile" section. You know, the part where the mag quits pretending it's in the business of producing high-brow fiction and informative reports on the decline of efficient manufacturing processes in America and gets down to the business of showing pictures of naked women.

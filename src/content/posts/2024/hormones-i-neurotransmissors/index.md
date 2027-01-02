@@ -1,13 +1,11 @@
 ---
 title: "Hormones vs. Neurotransmissors"
 description: "S'assemblen però no."
-authors: ["Dra. Valina"]
+date: 2024-03-19
 image: ./cover.jpg
 categories: ["apunts", "dibuixos"]
-tags: ["neurociència"]
 lang: ca
 draft: false
-date: 2024-03-19
 ---
 
 ## Taula de continguts

@@ -1,12 +1,12 @@
 ---
 title: "¿Qué puede salir mal?"
-description: "Sandra Ortonobes, La Hiperactina"
-authors: ["Dra. Valina"]
-image: ./cover.jpg
-categories: ["literatura"]
-tags: ["biologia", "neurociència"]
-draft: false
+author: "Sandra Ortonobes, La Hiperactina"
+description: "Libro de divulgación científica que nos enseña el mapa básico de nuestro cuerpo para entender de qué estamos hechos, cómo funcionamos y cómo interactuamos con nuestro entorno."
 date: 2024-10-02
+publish_year: 2020
+image: ./cover.jpg
+categories: [ "literatura" ]
+draft: false
 ---
 
 Los efectos del tabaco y, entre ellos, su capacidad adictiva se deben a su principal compuesto psicoactivo: la nicotina, la segunda droga más consumida después del alcohol. La nicotina activa los receptores del neurotransmisor acetilcolina, que se encuentran en el cerebro y en otras zonas del cuerpo. La acetilcolina interviene en procesos como la excitación mental y física, el aprendizaje, la memoria y algunos aspectos de la emoción, además de afectar a otras partes del cuerpo, como el movimiento muscular o el ritmo cardíaco. Como la nicotina tiene una estructura parecida a la acetilcolina, se hace pasar por ella, uniéndose a sus receptores y activándolos.<p>

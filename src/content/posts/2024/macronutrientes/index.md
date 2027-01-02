@@ -1,17 +1,15 @@
 ---
 title: "Macronutrients 101"
 description: "El coneixement ocupa lloc, però poc."
-authors: [ "Dr. Fenilalanino" ]
+date: 2024-03-16
 image: "./cover.jpg"
 image_attribution:
     author: 爪丨丂ㄒ乇尺_卩丨ㄒㄒ丨几Ꮆ乇尺
     site: Pixabay
     url: https://pixabay.com/es/illustrations/ai-generado-rollo-de-cerdo-asado-8582954/
 categories: [ "apunts" ]
-tags: ["biologia", "química", "nutrició"]
 lang: ca
 draft: false
-date: 2024-03-16
 ---
 
 ## Taula de continguts

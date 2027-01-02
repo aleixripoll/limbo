@@ -1,12 +1,12 @@
 ---
 title: "Fundamentos de Psicobiología"
-description: "A vegades llegeixo llibres de l'UNED."
-authors: [ "Dra. Valina" ]
+author: "Águeda del Abril Alonso et al."
+description: "Libro académico de primer curso de Psicología de la UNED."
+date: 2022-11-10
+publish_year: 2009
 image: ./cover.jpeg
 categories: [ "literatura" ]
-tags: [ "neurociència", "psicologia" ]
 draft: false
-date: 2022-11-10
 ---
 
 Las fibras procedentes de la retina decusan en el quiasma óptico para solventar la inversión de 180º que experimenta la imagen al atravesar el cristalino. Esta decusación del quiasma óptico está destinada a mantener una representación continua en el techo óptico y congruente con la imagen del campo visual, mientras que la decusación de los tractos motores es consecuencia de aquella y representa una adaptación destinada a aumentar la eficacia de las respuestas defensivas o de huida que dan los animales tetrápodos cuando se enfrentan a un peligro detectado visualmente.

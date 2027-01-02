@@ -1,16 +1,14 @@
 ---
 title: "Frases #3"
 description: "Recull de frases, tercer volum."
-authors: ["Dr. Fenilalanino"]
+date: 2009-04-04
 image: ./ai-generated-8776335_1280.webp
 image_attribution:
     author: beasternchen
     site: Pixabay
     url: https://pixabay.com/es/illustrations/ai-generado-libros-biblioteca-vela-8776335/
 categories: ["Cites"]
-tags: ["frases"]
 draft: false
-date: 2009-04-04
 ---
 
 El hombre razonable se adapta constantemente al mundo. El hombre no razonable quiere que el mundo se adapte a él. Por consiguiente, el progreso depende del hombre no razonable.\

@@ -1,12 +1,10 @@
 ---
 title: "Citas de George Bernard Shaw"
 description: "1856 - 1950"
-authors: ["Dr. Fenilalanino"]
+date: 2008-06-06
 image: ./cover.jpg
 categories: ["Cites"]
-tags: ["frases", "filosofia"]
 draft: false
-date: 2008-06-06
 ---
 
 > Algunas personas miran al mundo y dicen: «¿Por qué?». Otras miran al mundo y dicen: «¿Por qué no?».

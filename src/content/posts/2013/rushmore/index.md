@@ -1,13 +1,11 @@
 ---
 title: "Rushmore"
 description: "Película de Wes Anderson."
-authors: ["Dr. Fenilalanino"]
+date: 2013-08-23
 image: ./cover.webp
 categories: ["cine"]
-tags: ["peli", "humor"]
 lang: en
 draft: false
-date: 2013-08-23
 ---
 
 &mdash; They're gonna cancel Latin. They've got to make room for Japanese.

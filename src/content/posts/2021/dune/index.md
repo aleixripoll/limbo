@@ -1,12 +1,12 @@
 ---
 title: "Dune"
-description: "Frank Herbert"
-authors: [ "Dra. Valina" ]
+author: "Frank Herbert"
+description: "Mezcla de aventura, misticismo, intrigas políticas y ecologismo, Dune se convirtió desde el momento de su publicación en un fenómeno de culto de la ciencia-ficción."
+date: 2021-12-16
+publish_year: 1965
 image: ./cover.jpg
 categories: [ "literatura", "cine" ]
-tags: [ "filosofia", "ciència ficció" ]
 draft: false
-date: 2021-12-16
 ---
 
 Jessica volvió a perder la calma. Sintió el castañeo de sus dientes y los apretó con fuerza. Luego oyó cómo Paul recitaba la letanía con voz baja y calmada:

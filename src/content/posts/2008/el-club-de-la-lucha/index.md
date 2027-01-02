@@ -1,12 +1,12 @@
 ---
 title: "El club de la lucha"
-description: "Novela de Chuck Palahniuk, película de David Fincher."
-authors: ["Dr. Fenilalanino"]
-image: ./cover.jpg
-categories: ["literatura", "cine"]
-tags: []
-draft: false
+author: "Chuck Palahniuk"
+description: "Cada fin de semana, un puñado de jóvenes oficinistas se quita los zapatos y las camisas y pelean entre sí hasta la extenuación. Los lunes vuelven a sus despachos con los ojos amoratados y un embriagador sentimiento de omnipotencia. Pero estas reuniones son solo el comienzo del plan con el que Tyler Durden aspira a vengarse de una sociedad paralizada por el consumismo."
 date: 2008-06-02
+publish_year: 1996
+image: ./cover.jpg
+categories: [ "literatura", "cine" ]
+draft: false
 ---
 
 

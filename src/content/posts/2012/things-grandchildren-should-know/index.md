@@ -1,13 +1,13 @@
 ---
 title: "Things the grandchildren should know"
-description: "Autobiografia de Mark Oliver Everett, cantant dels Eels."
-authors: ["Dr. Fenilalanino"]
+author: "Mark Oliver Everett"
+description: "How does one young man survive the deaths of his entire family and manage to make something worthwhile of his life? In this poignant and original coming-of-age story, indie rock musician Mark Oliver Everett tells the story of his ridiculous, sometimes tragic, and always unsteady upbringing and how it fed into his creativity."
+date: 2012-10-12
+publish_year: 2007
 image: ./cover.jpg
-categories: ["literatura"]
-tags: []
+categories: [ "literatura" ]
 lang: en
 draft: false
-date: 2012-10-12
 ---
 
 Historically speaking, if I was in a room and there was someone in that room who could make my life an utter hell on earth, I would find that person, hope they would engage me in conversation, feel like I'd found the lost piece to my puzzle, see pictures in my head of us waking up together, our children, our adjoining burial plots fifty years down the line, and I'd truly believe that it was all for the best. For some reason, God made the women I'm attracted to crazy.

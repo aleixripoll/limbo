@@ -1,13 +1,11 @@
 ---
 title: "Eternal sunshine of the spotless mind"
 description: "Pel·lícula de Michel Gondry, guió de Charlie Kaufman."
-authors: ["Dr. Fenilalanino"]
+date: 2012-11-18
 image: ./cover.webp
 categories: ["cine"]
-tags: []
 lang: en
 draft: false
-date: 2012-11-18
 ---
 
 

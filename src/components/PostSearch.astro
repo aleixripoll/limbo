@@ -29,7 +29,7 @@ import { IoCloseOutline, IoSearchOutline } from "react-icons/io5";
       input.dataset.searchBound = "true";
       const entries = [...root.querySelectorAll<HTMLElement>(".post-cover-grid > article")].map(card => ({
         card,
-        text: normalize(`${card.querySelector(".post-cover-title")?.textContent ?? ""} ${card.querySelector(".post-cover-description")?.textContent ?? ""}`),
+        text: normalize(`${card.querySelector(".post-cover-title")?.textContent ?? ""} ${card.querySelector(".post-cover-description")?.textContent ?? ""} ${card.dataset.postDescription ?? ""}`),
         initiallyHidden: card.hasAttribute("data-initial-hidden"),
       }));
       const status = root.querySelector<HTMLElement>("[data-post-search-status]");

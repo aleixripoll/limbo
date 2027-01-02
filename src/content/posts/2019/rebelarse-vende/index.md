@@ -1,12 +1,12 @@
 ---
 title: "Rebelarse vende"
-description: "El negocio de la contracultura, por Joseph Heath y Andrew Potter."
-authors: ["Dr. Fenilalanino"]
-image: ./cover.jpg
-categories: ["literatura"]
-tags: ["filosofia"]
-draft: false
+author: "Joseph Heath, Andrew Potter"
+description: "Joseph Heath y Andrew Potter destrozan el mito que sigue dominando el pensamiento político, económico y cultural en el que se basan tanto el movimiento antiglobalización como el feminismo y el ecologismo. Defienden que las décadas de rebelión contracultural no sólo no han servido para nada, sino que han resultado contraproducentes para los fines que pretendían alcanzar."
 date: 2019-03-02
+publish_year: 2004
+image: ./cover.jpg
+categories: [ "literatura" ]
+draft: false
 ---
 
 Hace muchas décadas que el mundo occidental empezó a usar los países del Tercer Mundo como telón de fondo para sus viajes iniciáticos personales. Esta tentación procede directamente de la teoría contracultural. Dado que nuestra cultura es un sistema de manipulación y control, quizá logremos librarnos del engaño si nos zambullimos en otra cultura (cuanto más radicalmente opuesta, mejor).

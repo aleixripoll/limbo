@@ -1,12 +1,12 @@
 ---
 title: "El libro de la risa y el olvido"
-description: "Milan Kundera"
-authors: [ "Dr. Fenilalanino" ]
+author: "Milan Kundera"
+description: "Mientras Tamina, una joven viuda en el exilio, quiere recuperar sus diarios íntimos para reconstruir con ellos sus cada vez más vagos recuerdos de su vida matrimonial, Mirek, en Bohemia, trata, en cambio, de recobrar unas antiguas cartas de amor para borrar parte de su pasado."
+date: 2012-12-31
+publish_year: 1978
 image: ./cover.jpg
 categories: [ "literatura" ]
-tags: [ "filosofia", "societat" ]
 draft: false
-date: 2012-12-31
 ---
 
 La grafomanía (la manía de escribir libros) se convierte fatalmente en una epidemia masiva cuando el desarrollo de la sociedad adquiere tres características básicas:

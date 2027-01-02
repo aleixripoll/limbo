@@ -4,13 +4,11 @@ import { render } from "astro:content";
 import type { CollectionEntry } from "astro:content";
 import { FiBookOpen, FiChevronLeft, FiChevronRight, FiGrid } from "react-icons/fi";
 //import Share from "@components/Share.astro";
-// getSinglePage import removed (not used)
 import dateFormat from "@lib/utils/dateFormat";
 import { humanize, markdownify, slugify } from "@lib/utils/textConverter";
 import CategoryGridIcon from "@components/CategoryGridIcon";
 import { BiCalendar, BiPlus, BiSolidChevronUpCircle, BiX } from "react-icons/bi";
 import Disqus from "@components/Disqus";
-//const allAuthors = await getSinglePage("authors");
 interface Props {
   post: CollectionEntry<"posts">;
   previousPost?: CollectionEntry<"posts">;
@@ -18,7 +16,7 @@ interface Props {
 }
 const { post, previousPost, nextPost } = Astro.props;
 const { Content, remarkPluginFrontmatter } = await render(post);
-const { title, description, categories, image, image_attribution, date } = post.data;
+const { title, author, description, categories, image, image_attribution, date } = post.data;
 
 const lastModifiedIso = remarkPluginFrontmatter.lastModified as string | undefined;
 const isDrawingsPost = categories.some((category: string) => slugify(category) === "dibuixos");
@@ -110,36 +108,8 @@ const navigationClass = "inline-flex h-10 items-center justify-center rounded-lg
 
       <div class="post-heading-text text-center md:text-left">
         <h1 set:html={markdownify(title)} class="text-[1.625rem] md:text-[2rem] mt-0 mb-1 font-semibold dark:text-gray-300" />
-        <p class="pt-1 pb-3 text-[22px] md:text-2xl font-light leading-relaxed opacity-80">{description}</p>
+        <p class="pt-1 pb-3 text-[22px] md:text-2xl font-light leading-relaxed opacity-80">{author || description}</p>
         <ul class="pt-1 flex flex-wrap items-center justify-center md:justify-start text-base font-light text-gray-500 dark:text-gray-400">
-          {/*<li class="mx-3">
-            {
-              allAuthors
-                .filter((author: any) =>
-                  authors
-                    .map((author: string) => slugify(author))
-                    .includes(slugify(author.data.title))
-                )
-                .map((author: any) => (
-                  <a
-                    href={`${import.meta.env.BASE_URL}authors/${slugify(author.id)}`}
-                    class="flex items-center font-medium hover:text-primary"
-                  >
-                    {author.data.image && (
-                      <Image
-                        src={author.data.image}
-                        alt={author.data.title}
-                        height={50}
-                        width={50}
-                        class="mr-2 h-6 w-6 rounded-full"
-                      />
-                    )}
-                    <BiUser className="mr-1 h-[18px] w-[18px]" />
-                    <span>{author.data.title}</span>
-                  </a>
-                ))
-            }
-          </li>*/}
           <li class="pb-2 mr-2 flex flex-wrap items-center">
             <BiCalendar className="mr-2 h-[18px] w-[18px] shrink-0 text-current" aria-hidden="true" />
             {date ? dateFormat(date) : lastModifiedIso ? dateFormat(lastModifiedIso) : ""}

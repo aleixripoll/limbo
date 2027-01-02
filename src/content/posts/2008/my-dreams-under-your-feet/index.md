@@ -1,13 +1,12 @@
 ---
 title: "He wishes for the cloths of heaven"
+author: "William Butler Yeats"
 description: "Poema de William Butler Yeats descobert a la pel·lícula Equilibrium."
-authors: ["Dr. Fenilalanino"]
+date: 2008-05-31
 image: ./cover.jpg
 categories: ["literatura"]
-tags: ["poesia"]
 lang: en
 draft: false
-date: 2008-05-31
 ---
 
 Had I the heavens’ embroidered cloths,\

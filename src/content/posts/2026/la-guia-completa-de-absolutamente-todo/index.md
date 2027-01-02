@@ -1,13 +1,13 @@
 ---
 title: "La guía completa de absolutamente todo"
-description: "Adam Rutherford, Hannah Fry"
-authors: ["Dra. Valina"]
+author: "Adam Rutherford, Hannah Fry"
+description: "Hannah Fry y Adam Rutherford colaboran en esta obra para demostrar que la realidad no es lo que parece, que el sentido común no es ni común ni sensato y que nuestras mentes han evolucionado para mentirnos todo el tiempo."
+date: 2026-05-05
+publish_year: 2021
 image: ./cover.jpg
-categories: ["literatura"]
-tags: []
+categories: [ "literatura" ]
 lang: es
 draft: false
-date: 2026-05-05
 ---
 
 El universo terminará cuando sucumba a la segunda ley de la termodinámica. Todos los sistemas cerrados tienden al equilibrio, el punto en el que la energía libre se ha consumido: una taza de té se enfría hasta alcanzar la temperatura ambiente, un balón baja rodando por una colina hasta detenerse. Mientras esto ocurre, la entropía del sistema aumenta, y la inamovible segunda ley dicta que la entropía solo hace que aumentar. Si consideramos que el universo en su conjunto es un sistema cerrado, entonces llegará el día en que no quedará energía libre disponible, la entropía habrá alcanzado su nivel máximo en todas partes, la temperatura del universo entero será de cero absoluto, y el universo alcanzará un estado de equilibrio final y perfecto.

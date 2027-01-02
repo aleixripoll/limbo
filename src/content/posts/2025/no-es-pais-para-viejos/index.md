@@ -1,13 +1,13 @@
 ---
 title: "No es país para viejos"
-description: "Cormac McCarthy"
-authors: ["Dra. Valina"]
+author: "Cormac McCarthy"
+description: "Llewelyn Moss descubre por casualidad la escena de una carnicería entre narcos. Entre los cuerpos y los paquetes de heroína, descubre también algo más de dos millones de dólares. A partir de este momento comienza la violenta carrera de Moss por escapar."
+date: 2025-03-02
+publish_year: 2005
 image: ./cover.jpg
-categories: ["literatura"]
-tags: []
+categories: [ "literatura" ]
 lang: es
 draft: false
-date: 2025-03-02
 ---
 
 Hace tiempo leí en un periódico de aquí que unos maestros encontraron de casualidad una encuesta que enviaron en los años treinta a varias escuelas del país. Incluía un cuestionario sobre cuáles eran los problemas de la enseñanza en las escuelas. Y encontraron unos formularios que habían enviado desde varios puntos del país respondiendo a estas preguntas. Y los mayores problemas mencionados eran cosas como hablar en clase y correr por los pasillos. Mascar chicle. Copiar los deberes. Cosas por el estilo. Cogieron uno de los impresos que estaba en blanco, hicieron fotocopias y los volvieron a enviar a las mismas escuelas. Cuarenta años después. Y he aquí las respuestas. Violación, incendio premeditado, asesinato. Drogas. Suicidio. Me puse a pensar en eso. Porque la mayoría de las veces cuando digo que el mundo se está yendo al infierno la gente simplemente sonríe y me dice que me estoy haciendo viejo. Que ese es uno de los síntomas. Pero lo que yo creo es que cualquiera que no vea la diferencia entre violar y asesinar gente y mascar chicle tiene un problema mucho mayor que el que tengo yo. (...)

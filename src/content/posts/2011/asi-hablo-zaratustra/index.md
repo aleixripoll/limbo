@@ -1,12 +1,12 @@
 ---
 title: "Así habló Zaratustra"
-description: "Friedrich Nietzsche"
-authors: [ "Dr. Fenilalanino" ]
+author: "Friedrich Nietzsche"
+description: "Nietzsche puso en boca del legendario filósofo persa Zaratustra la quintaesencia de su mensaje: el superhombre, la muerte de Dios, la voluntad de poder y el eterno retorno de lo idéntico."
+date: 2011-05-14
+publish_year: 1883
 image: ./cover.jpg
 categories: [ "literatura" ]
-tags: ["filosofia"]
 draft: false
-date: 2011-05-14
 ---
 
 Es difícil vivir con hombres, porque callar es muy difícil.

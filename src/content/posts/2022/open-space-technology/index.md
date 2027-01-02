@@ -1,13 +1,13 @@
 ---
 title: "Open Space Technology"
-description: "Tractat sobre organitzar reunions, per Harrison Owen."
-authors: ["Dr. Fenilalanino"]
+author: "Harrison Owen"
+description: "Method for organizing and running a meeting or multi-day conference."
+date: 2022-09-02
+publish_year: 1992
 image: ./cover.jpg
-categories: ["literatura"]
-tags: ["empresa"]
+categories: [ "literatura" ]
 lang: en
 draft: false
-date: 2022-09-02
 ---
 
 Behavior at an Open Space gathering is guided by four principles and one law.

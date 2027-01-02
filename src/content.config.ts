@@ -8,7 +8,9 @@ const postsCollection = defineCollection({
     z.object({
       title: z.string(),
       meta_title: z.string().optional(),
+      author: z.string().optional(),
       description: z.string().optional(),
+      publish_year: z.number().int().optional(),
       date: z.coerce.date().optional(),
       image: image().optional(),
       image_attribution: z
@@ -18,7 +20,6 @@ const postsCollection = defineCollection({
           url: z.string(),
         })
         .optional(),
-      authors: z.array(z.string()).default(["admin"]),
       categories: z.array(z.string()).default(["untagged"]),
       tags: z.array(z.string()).default([]),
       lang: z.string().optional(),

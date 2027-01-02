@@ -1,12 +1,12 @@
 ---
 title: "Más allá del bien y del mal"
-description: "Friedrich Nietzsche"
-authors: [ "Dr. Fenilalanino" ]
+author: "Friedrich Nietzsche"
+description: "Friedrich Nietzsche (1844-1900) da un paso más en la radicalidad de su pensamiento filosófico."
+date: 2008-06-09
+publish_year: 1886
 image: ./cover.jpg
 categories: [ "literatura" ]
-tags: ["filosofia"]
 draft: false
-date: 2008-06-09
 ---
 
 ### En la cima de los montes

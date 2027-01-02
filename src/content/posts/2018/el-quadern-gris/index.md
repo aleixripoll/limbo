@@ -1,13 +1,13 @@
 ---
 title: "El quadern gris"
-description: "Autobiografia de Josep Pla."
-authors: ["Dr. Fenilalanino"]
+author: "Josep Pla"
+description: "Per mitjà d'un dietari, Pla retrata tant el món de l'Empordà del qual prové com el seu entorn a la gran capital."
+date: 2019-04-04
+publish_year: 1966
 image: ./cover.jpg
-categories: ["literatura"]
-tags: []
+categories: [ "literatura" ]
 lang: ca
 draft: false
-date: 2019-04-04
 ---
 
 A la biblioteca, un dia Climent em preguntà:

@@ -1,12 +1,12 @@
 ---
 title: "Trainspotting"
-description: "Irvine Welsh"
-authors: [ "Dr. Fenilalanino" ]
+author: "Irvine Welsh"
+description: "Sus protagonistas son un grupo de jóvenes desesperadamente realistas, que saben que nada o casi nada va a cambiar, habitantes del otro Edimburgo, el que no aparece en los famosos festivales, capital europea del sida y paraíso de la desocupación, la miseria y la prostitución, embarcados en una peripecia vital cuyo combustible es la droga."
+date: 2008-06-14
+publish_year: 1993
 image: ./cover.jpeg
 categories: [ "literatura", "cine" ]
-tags: [ "societat" ]
 draft: false
-date: 2008-06-14
 ---
 
 

@@ -1,13 +1,11 @@
 ---
 title: "Vitamines 101"
 description: "Definició i resum de funcions per a gent ocupada."
-authors: ["Dra. Valina"]
+date: 2024-02-07
 image: "./vitamines.webp"
 categories: ["apunts", "dibuixos"]
-tags: ["vitamines", "nutrició"]
 lang: ca
 draft: false
-date: 2024-02-07
 ---
 
 ## Taula de continguts

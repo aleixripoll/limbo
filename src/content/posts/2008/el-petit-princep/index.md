@@ -1,12 +1,12 @@
 ---
 title: "El principito"
-description: "Antoine de Saint-Exupéry"
-authors: [ "Dr. Fenilalanino" ]
+author: "Antoine de Saint-Exupéry"
+description: "Fábula mítica y relato filosófico que interroga acerca de la relación del ser humano con su prójimo y con el mundo, El Principito concentra, con maravillosa simplicidad, la constante reflexión de Saint-Exupéry sobre la amistad, el amor, la responsabilidad y el sentido de la vida."
+date: 2008-05-31
+publish_year: 1943
 image: ./cover.webp
 categories: [ "literatura" ]
-tags: [ "filosofia" ]
 draft: false
-date: 2008-05-31
 ---
 
 &ndash; Conozco un planeta donde hay un Señor Carmesí. Jamás ha aspirado una flor. Jamás ha mirado a una estrella. Jamás ha querido a nadie. No ha hecho más que sumas y restas. Y todo el día repite como tú: «¡Soy un hombre serio! ¡Soy un hombre serio!» Se infla de orgullo. Pero no es un hombre; ¡es un hongo!

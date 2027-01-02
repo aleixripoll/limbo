@@ -1,12 +1,12 @@
 ---
 title: "Lucro sucio"
-description: "Economía para los que odian el capitalismo, por Joseph Heath."
-authors: ["Dr. Fenilalanino"]
-image: ./cover.jpg
-categories: ["literatura"]
-tags: ["economia"]
-draft: false
+author: "Joseph Heath"
+description: "Heath muestra qué hay de erróneo en la idea de que el capitalismo obedece a un orden natural o que cualquier reducción de impuestos es buena, y explica a la izquierda por qué debemos resistir la tentación de jugar con los precios o por qué la búsqueda de beneficios no es tan mala."
 date: 2019-06-26
+publish_year: 2009
+image: ./cover.jpg
+categories: [ "literatura" ]
+draft: false
 ---
 
 Las mujeres normalmente ganan menos que los hombres. Hay varias razones para esto, una de ellas la discriminación sexual. Para eliminar lo primero, se acepta generalmente que los hombres y mujeres que hacen el mismo trabajo deben recibir el mismo salario. La idea de «igual salario por igual trabajo» está fuera de toda controversia.

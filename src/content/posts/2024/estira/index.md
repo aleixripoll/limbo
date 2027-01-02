@@ -1,12 +1,10 @@
 ---
 title: "Estiraments sí o no?"
 description: "Terraplanistes a mi."
-authors: ["Dr. Fenilalanino"]
+date: 2024-06-17
 image: ./estira.webp
 categories: ["apunts", "dibuixos"]
-tags: ["esport", "fisioteràpia"]
 draft: false
-date: 2024-06-17
 ---
 
 > Todas las técnicas de estiramientos consiguen aumentar la amplitud de movimiento articular. La razones de esta ganancia en amplitud de movimiento, muy al contrario de lo que se pensaba, no parece ser el resultado de un cambio estructural del músculo, sino que todo parece residir en una progresiva elevación periférica y central de la tolerancia al dolor producido por el estiramiento, con una consiguiente elevación de la amplitud de movimiento.

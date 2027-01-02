@@ -1,13 +1,13 @@
 ---
 title: "Three men in a boat"
-description: "Jerome K. Jerome"
-authors: [ "Dr. Fenilalanino" ]
+author: "Jerome K. Jerome"
+description: "Misadventures of three friends and their faithful dog as they embark on a boating holiday along the River Thames. Originally intended as a travel guide, the book is packed with humor, witty observations, and timeless charm."
+date: 2016-05-21
+publish_year: 1889
 image: ./cover.jpg
 categories: [ "literatura" ]
-tags: ["humor"]
 lang: en
 draft: false
-date: 2016-05-21
 ---
 
 It is a most extraordinary thing, but I never read a patent medicine advertisement without being impelled to the conclusion that I am suffering from the particular disease therein dealt with in its most virulent form. The diagnosis seems in every case to correspond exactly with all the sensations that I have ever felt.

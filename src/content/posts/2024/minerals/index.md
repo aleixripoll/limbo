@@ -1,13 +1,11 @@
 ---
 title: "Minerals 101"
 description: "Tot el que cal menjar de la taula periòdica."
-authors: ["Dra. Valina"]
+date: 2024-02-09
 image: cover.jpeg
 categories: ["apunts", "dibuixos"]
-tags: ["nutrició"]
 lang: ca
 draft: false
-date: 2024-02-09
 ---
 
 ## Taula de continguts

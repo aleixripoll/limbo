@@ -1,13 +1,13 @@
 ---
 title: Stoner
-authors: ["Dr. Fenilalanino"]
+author: "John Williams"
+description: "William Stoner es un hijo de campesinos que descubre su pasión por la literatura en la universidad y se convierte en un discreto profesor. La novela explora la dignidad, la melancolía y la resiliencia de una existencia común y corriente."
+date: 2026-08-19
+publish_year: 1965
 image: ./cover.jpg
-categories: ["literatura"]
-tags: []
+categories: [ "literatura" ]
 lang: es
 draft: false
-date: 2026-08-19
-description: "John Williams"
 ---
 
 

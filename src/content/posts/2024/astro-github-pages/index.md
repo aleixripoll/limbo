@@ -2,15 +2,13 @@
 title: "Astro en GitHub Pages"
 slug: astro-github-pages
 description: "Cómo cambiar de base URL sin morir en el intento."
-authors: ["Dra. Valina"]
+date: 2024-02-20
 image: "./pexels-khizar-hayat-1114703.jpg"
 image_attribution:
     author: Khizar Hayat
     url: https://www.pexels.com/photo/gray-keypad-1114703/
 categories: ["apunts"]
-tags: ["programació", "astro", "github"]
 draft: false
-date: 2024-02-20
 ---
 
 Entrada un poco meta para documentar algunos problemillas que encontré desplegando este sitio en Github Pages.

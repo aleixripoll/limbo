@@ -1,12 +1,12 @@
 ---
 title: "Superviviente"
-description: "Chuck Palahniuk"
-authors: [ "Dr. Fenilalanino" ]
+author: "Chuck Palahniuk"
+description: "Tender Branson es el único pasajero del vuelo 2039, que se estrellará en el desierto australiano. Último superviviente de una secta que ordenaba el suicidio a sus fieles cuando eran descubiertos, la Iglesia del Credo, dicta su particular historia a la caja negra del avión antes de su previsible desenlace."
+date: 2011-06-23
+publish_year: 1999
 image: ./cover.jpeg
 categories: [ "literatura" ]
-tags: [ "societat" ]
 draft: false
-date: 2011-06-23
 ---
 
 Para mi asistente, cuando empezamos hace diez años, yo no era un mangui. Al principio, yo era un caso de desorden obsesivo-compulsivo. Ella acababa de sacarse el título y tenía aún sus libros de texto para demostrarlo.

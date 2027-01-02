@@ -1,17 +1,15 @@
 ---
 title: "Six Feet Under"
 description: "Everything is bad for something. Serie de HBO."
-authors: ["Dr. Fenilalanino"]
+date: 2012-01-08
 image: ./cover.jpg
 image_attribution:
     author: Six Feet Under
     site: HBO
     url: https://www.hbo.com/six-feet-under
 categories: ["cine"]
-tags: ["tv"]
 lang: en
 draft: false
-date: 2012-01-08
 ---
 
 &mdash; You know what I think?
